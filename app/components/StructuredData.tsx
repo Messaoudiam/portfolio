@@ -1,80 +1,26 @@
+import { useTranslations } from "next-intl";
+import { SITE } from "@/lib/site";
+
 export default function StructuredData({ locale }: { locale: string }) {
-  const personSchema = {
-    "@context": "https://schema.org",
-    "@type": "Person",
-    name: "Messaoud ZOUGGAB",
-    jobTitle: locale === 'fr' ? "Développeur Fullstack" : "Fullstack Developer",
-    description: locale === 'fr'
-      ? "Développeur fullstack passionné spécialisé en React, Angular, NestJS et technologies web modernes."
-      : "Passionate fullstack developer specializing in React, Angular, NestJS, and modern web technologies.",
-    url: "https://codingmessaoud.com",
-    email: "codingmessaoud@gmail.com",
-    image: "https://codingmessaoud.com/og-image.png",
-    address: {
-      "@type": "PostalAddress",
-      addressLocality: "Lyon",
-      addressCountry: "FR"
-    },
-    sameAs: [
-      "https://www.linkedin.com/in/messaoud-zouggab/",
-      "https://www.malt.fr/profile/messaoudzouggab",
-      "https://github.com/Messaoudiam"
-    ],
-    knowsAbout: [
-      "TypeScript",
-      "React",
-      "Angular",
-      "NestJS",
-      "Node.js",
-      "Docker",
-      "DevOps",
-      "Fullstack Development",
-      "Web Development"
-    ],
-    worksFor: {
-      "@type": "Organization",
-      name: "Clic-ERP"
-    }
-  };
+  const t = useTranslations("Meta");
 
-  const websiteSchema = {
-    "@context": "https://schema.org",
-    "@type": "WebSite",
-    name: "Messaoud ZOUGGAB Portfolio",
-    url: "https://codingmessaoud.com",
-    description: locale === 'fr'
-      ? "Portfolio professionnel de Messaoud ZOUGGAB, développeur fullstack spécialisé en React, Angular et NestJS."
-      : "Professional portfolio of Messaoud ZOUGGAB, fullstack developer specializing in React, Angular and NestJS.",
-    inLanguage: [locale === 'fr' ? "fr-FR" : "en-US"],
-    author: {
-      "@type": "Person",
-      name: "Messaoud ZOUGGAB"
-    }
-  };
-
-  const profilePageSchema = {
+  const data = {
     "@context": "https://schema.org",
     "@type": "ProfilePage",
+    url: `${SITE.url}/${locale}`,
+    inLanguage: locale,
     mainEntity: {
       "@type": "Person",
-      name: "Messaoud ZOUGGAB"
-    }
+      name: SITE.name,
+      jobTitle: t("jobTitle"),
+      description: t("description"),
+      url: SITE.url,
+      image: `${SITE.url}/messaoud-zouggab.webp`,
+      address: { "@type": "PostalAddress", addressLocality: "Lyon", addressCountry: "FR" },
+      sameAs: [SITE.linkedin, SITE.github],
+      knowsAbout: ["TypeScript", "React", "Next.js", "Node.js", "NestJS", "PostgreSQL", "Docker"],
+    },
   };
 
-  return (
-    <>
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(personSchema) }}
-      />
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(websiteSchema) }}
-      />
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(profilePageSchema) }}
-      />
-    </>
-  );
+  return <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(data) }} />;
 }
