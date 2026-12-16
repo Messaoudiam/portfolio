@@ -49,9 +49,9 @@ export default function Home({ params }: { params: Promise<{ locale: string }> }
     { label: "GitHub", value: "Messaoudiam", action: contact("open"), href: SITE.github },
   ];
 
-  const parts = (id: string) => (
-    <dl className={`${s.parts} mt-8`}>
-      {(plan.raw(`parts.${id}`) as [string, string][]).map(([name, value]) => (
+  const parts = (rows: [string, string][], className = "mt-8") => (
+    <dl className={`${s.parts} ${className}`}>
+      {rows.map(([name, value]) => (
         <div key={name}>
           <dt className={s.mono}>{name}</dt>
           <dd>{value}</dd>
@@ -169,7 +169,7 @@ export default function Home({ params }: { params: Promise<{ locale: string }> }
           </div>
           <div className={s.content}>
             <p className="max-w-[46ch] text-2xl leading-snug">{projects("adherence.text")}</p>
-            {parts("adherence")}
+            {parts(plan.raw("parts.adherence"))}
             {visit("adherence.coach", "https://www.adherence.coach")}
             <figure className="mt-12">
               <div className={s.plate}>
@@ -228,7 +228,7 @@ export default function Home({ params }: { params: Promise<{ locale: string }> }
                   ))}
                 </div>
               )}
-              {parts(id)}
+              {parts(plan.raw(`parts.${id}`))}
               {url && visit(site, url)}
             </div>
           </section>
@@ -240,19 +240,27 @@ export default function Home({ params }: { params: Promise<{ locale: string }> }
               {background("title")}
             </h2>
           </div>
-          <div className={`${s.content} grid gap-x-12 gap-y-9 md:grid-cols-2`}>
+          <div className={`${s.content} space-y-12`}>
             <div>
               <h3 className="text-2xl">{background("training")}</h3>
-              <p className="mt-3 font-semibold leading-snug">{background("devops")}</p>
-              <p className={s.soft}>{background("devopsText")}</p>
-              <p className="mt-4 font-semibold leading-snug">{background("cda")}</p>
-              <p className={s.soft}>{background("cdaText")}</p>
+              <div className="mt-4 grid gap-x-12 gap-y-5 md:grid-cols-2">
+                <div>
+                  <p className="font-semibold leading-snug">{background("devops")}</p>
+                  <p className={s.soft}>{background("devopsText")}</p>
+                </div>
+                <div>
+                  <p className="font-semibold leading-snug">{background("cda")}</p>
+                  <p className={s.soft}>{background("cdaText")}</p>
+                </div>
+              </div>
             </div>
             <div>
               <h3 className="text-2xl">{background("tools")}</h3>
-              <p className="mt-3">{background("toolsText")}</p>
-              <h3 className="mt-8 text-2xl">{background("languages")}</h3>
-              <p className="mt-3">{background("languagesText")}</p>
+              {parts(background.raw("toolsList"), "mt-4")}
+            </div>
+            <div>
+              <h3 className="text-2xl">{background("languages")}</h3>
+              {parts(background.raw("languagesList"), `${s.languages} mt-4`)}
             </div>
           </div>
         </section>

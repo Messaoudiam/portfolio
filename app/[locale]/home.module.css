@@ -233,6 +233,25 @@
   line-height: 1.4;
 }
 
+/* Trois langues : une par ligne sur mobile, côte à côte ensuite. */
+@media (max-width: 39.99rem) {
+  .languages {
+    grid-template-columns: 1fr;
+  }
+
+  .languages > div {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+  }
+}
+
+@media (min-width: 40rem) {
+  .languages {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
 .plate {
   border: 1px solid var(--ink);
   padding: 0.375rem;

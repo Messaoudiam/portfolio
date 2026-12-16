@@ -60,9 +60,47 @@
     "cda": "Concepteur développeur d’applications, Wild Code School, 2025",
     "cdaText": "Développement web fullstack.",
     "tools": "Outils de tous les jours",
-    "toolsText": "TypeScript, React, Next.js, Node.js, NestJS, PostgreSQL, Docker et GitHub Actions. Vitest, Jest et Playwright pour les tests. Claude Code et Codex au quotidien.",
+    "toolsList": [
+      [
+        "Interface",
+        "React, Next.js, TypeScript"
+      ],
+      [
+        "API",
+        "Node.js, NestJS, TypeScript"
+      ],
+      [
+        "Données",
+        "PostgreSQL"
+      ],
+      [
+        "Livraison",
+        "Docker, GitHub Actions"
+      ],
+      [
+        "Tests",
+        "Vitest, Jest, Playwright"
+      ],
+      [
+        "Assistants IA",
+        "Claude Code, Codex"
+      ]
+    ],
     "languages": "Langues",
-    "languagesText": "Français (langue maternelle), anglais (C1), espagnol (B1)."
+    "languagesList": [
+      [
+        "Français",
+        "Langue maternelle"
+      ],
+      [
+        "Anglais",
+        "C1"
+      ],
+      [
+        "Espagnol",
+        "B1"
+      ]
+    ]
   },
   "Contact": {
     "title": "Une mission à me confier ?",

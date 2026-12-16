@@ -60,9 +60,47 @@
     "cda": "Application designer and developer, Wild Code School, 2025",
     "cdaText": "Full-stack web development.",
     "tools": "Everyday tools",
-    "toolsText": "TypeScript, React, Next.js, Node.js, NestJS, PostgreSQL, Docker and GitHub Actions. Vitest, Jest and Playwright for testing. Claude Code and Codex every day.",
+    "toolsList": [
+      [
+        "Interface",
+        "React, Next.js, TypeScript"
+      ],
+      [
+        "API",
+        "Node.js, NestJS, TypeScript"
+      ],
+      [
+        "Data",
+        "PostgreSQL"
+      ],
+      [
+        "Delivery",
+        "Docker, GitHub Actions"
+      ],
+      [
+        "Tests",
+        "Vitest, Jest, Playwright"
+      ],
+      [
+        "AI assistants",
+        "Claude Code, Codex"
+      ]
+    ],
     "languages": "Languages",
-    "languagesText": "French (native), English (C1), Spanish (B1)."
+    "languagesList": [
+      [
+        "French",
+        "Native"
+      ],
+      [
+        "English",
+        "C1"
+      ],
+      [
+        "Spanish",
+        "B1"
+      ]
+    ]
   },
   "Contact": {
     "title": "Have a project for me?",
