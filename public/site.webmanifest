@@ -1,7 +1,7 @@
 {
-  "name": "Messaoud ZOUGGAB | Fullstack Developer",
-  "short_name": "Messaoud ZOUGGAB",
-  "description": "Passionate fullstack developer specializing in React, Angular, NestJS, and modern web technologies",
+  "name": "Messaoud Zouggab",
+  "short_name": "Messaoud Zouggab",
+  "description": "Développeur fullstack TypeScript freelance",
   "icons": [
     {
       "src": "/android-chrome-192x192.png",
@@ -14,7 +14,7 @@
       "type": "image/png"
     }
   ],
-  "theme_color": "#000000",
+  "theme_color": "#1c3fd0",
   "background_color": "#ffffff",
   "display": "standalone",
   "start_url": "/",

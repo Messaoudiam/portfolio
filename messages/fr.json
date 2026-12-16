@@ -1,88 +1,222 @@
 {
-  "Header": {
-    "about": "À propos",
+  "Meta": {
+    "title": "Messaoud Zouggab, développeur fullstack TypeScript freelance",
+    "description": "Développeur fullstack freelance à Lyon et en full remote : React, Next.js, Node.js, NestJS. Je construis des produits web, du besoin à la mise en ligne.",
+    "jobTitle": "Développeur fullstack TypeScript"
+  },
+  "Nav": {
+    "label": "Navigation principale",
     "projects": "Projets",
+    "background": "Parcours",
     "contact": "Contact",
-    "scrollToTop": "Retour en haut"
+    "otherLanguage": "English"
   },
   "Hero": {
-    "name": "Messaoud ZOUGGAB",
-    "title": "Développeur Fullstack",
-    "description": "Je suis un développeur fullstack passionné avec une forte expertise en TypeScript, Angular et NestJS. Je travaille actuellement chez Clic-ERP en tant que développeur fullstack, où je suis responsable du développement et de la maintenance des applications web de l'entreprise.",
-    "viewProjects": "Voir les projets",
-    "getInTouch": "Me contacter",
-    "scrollToAbout": "Défiler vers la section À propos"
-  },
-  "About": {
-    "title": "À propos de moi",
-    "intro1": "Je suis Messaoud ZOUGGAB, un développeur fullstack passionné avec une expertise en technologies web modernes. Actuellement chez Clic-ERP depuis février 2025, je me spécialise en React, Angular, NestJS et dans la création d'applications web évolutives.",
-    "intro2": "Mon parcours inclut la maîtrise des technologies frontend et backend, avec un accent actuel sur l'expansion de mes compétences en pratiques DevOps. Je suis particulièrement intéressé par l'architecture microservices et la conteneurisation avec Docker.",
-    "skillsTitle": "Compétences & Technologies",
-    "frontend": "Frontend",
-    "backend": "Backend",
-    "database": "Base de données",
-    "devops": "DevOps",
-    "experienceTitle": "Expérience",
-    "currentJob": "Développeur Fullstack",
-    "currentPeriod": "Fév 2025 - Aujourd'hui",
-    "currentCompany": "Clic-ERP",
-    "currentDescription": "Création de solutions ERP innovantes utilisant des technologies web modernes et contribution au développement d'applications évolutives.",
-    "learningJob": "Apprentissage & Développement",
-    "learningPeriod": "En cours",
-    "learningDescription": "Expansion continue des compétences en pratiques DevOps et architecture microservices tout en explorant les stratégies modernes de déploiement et de conteneurisation."
+    "intro": "Développeur fullstack TypeScript en freelance : React, Next.js, Node.js et NestJS. En full remote ou à Lyon.",
+    "contact": "Me contacter",
+    "projects": "Voir les projets"
   },
   "Projects": {
-    "title": "Projets sélectionnés",
-    "current": "En cours",
-    "website": "Site web",
-    "github": "GitHub",
-    "frontend": "Frontend",
-    "backend": "Backend",
-    "caminotv": {
-      "title": "Camino TV",
-      "description": "Plateforme complète inspirée de Camino TV, le premier média lifestyle de France. Permet de découvrir et gérer les meilleurs deals sneakers, streetwear, tech et gaming. Backend complet avec Prisma, PostgreSQL, Supabase et système d'authentification avancé."
+    "title": "Projets",
+    "visit": "Ouvrir {site}",
+    "adherence": {
+      "name": "Adhérence",
+      "role": "Fondateur et seul développeur",
+      "period": "Depuis mai 2026",
+      "text": "Un SaaS de coaching sportif construit de zéro : programmes, nutrition, rendez-vous et abonnements."
     },
-    "systemefluide": {
-      "title": "Système Fluide",
-      "description": "Application moderne de suivi fitness avec système de progression infinie. Comprend le suivi quotidien des métriques (calories, macros, poids, pas), l'enregistrement des entraînements et une méthodologie basée sur la science. PWA prête avec autonomie complète pour tous les niveaux de fitness."
+    "clicsteer": {
+      "name": "ClicSteer",
+      "role": "Développeur fullstack chez CLIC-ERP, en binôme",
+      "period": "Février 2025 à novembre 2026",
+      "text": "Un logiciel de conformité utilisé par plus de 200 établissements et 1 000 personnes. J’ai choisi les technologies de la nouvelle version, développée à deux."
     },
-    "mediatech": {
-      "title": "MediaTech",
-      "description": "Plateforme moderne de gestion de médias construite avec Angular 19 et NestJS. Comprend des composants autonomes, Prisma ORM, authentification JWT et conteneurisation Docker complète avec pipeline CI/CD. Déployée avec Docker sur VPS."
+    "creancia": {
+      "name": "Créancia",
+      "role": "Mission freelance, seul développeur",
+      "period": "Octobre à décembre 2025",
+      "text": "Une application de suivi des dossiers de sinistre, pour un propriétaire de garages de la région lyonnaise. Livrée en 8 semaines.",
+      "story": [
+        [
+          "Avant",
+          "Il imprimait les documents de chaque dossier et les faisait signer sur papier. Pour être payé, il envoyait son RIB, et il fallait l’ajouter comme bénéficiaire avant de faire le virement."
+        ],
+        [
+          "Le plus dur",
+          "Comprendre un métier que je ne connaissais pas : les étapes d’un dossier de sinistre, les documents à faire signer et ce qu’il faut pour qu’il soit complet."
+        ],
+        [
+          "Maintenant",
+          "S’il manque une information obligatoire, le dossier ne part pas. Sinon, les trois documents à signer sont créés et envoyés par Yousign, et le dossier se met à jour dès la signature. Les garages paient par carte, avec Stripe. Mon client a moins de vérifications à faire et peut traiter plus de dossiers."
+        ]
+      ]
     }
   },
+  "Background": {
+    "title": "Parcours",
+    "training": "Formation",
+    "devops": "DevOps, Cocadmin, 2026",
+    "devopsText": "Ansible, Terraform, Kubernetes et GitLab CI.",
+    "cda": "Concepteur développeur d’applications, Wild Code School, 2025",
+    "cdaText": "Développement web fullstack.",
+    "tools": "Outils de tous les jours",
+    "toolsList": [
+      [
+        "Interface",
+        "React, Next.js, TypeScript"
+      ],
+      [
+        "API",
+        "Node.js, NestJS, TypeScript"
+      ],
+      [
+        "Données",
+        "PostgreSQL"
+      ],
+      [
+        "Livraison",
+        "Docker, GitHub Actions"
+      ],
+      [
+        "Tests",
+        "Vitest, Jest, Playwright"
+      ],
+      [
+        "Assistants IA",
+        "Claude Code, Codex"
+      ]
+    ],
+    "languages": "Langues",
+    "languagesList": [
+      [
+        "Français",
+        "Langue maternelle"
+      ],
+      [
+        "Anglais",
+        "C1"
+      ],
+      [
+        "Espagnol",
+        "B1"
+      ]
+    ]
+  },
   "Contact": {
-    "title": "Travaillons ensemble",
-    "subtitle": "Je suis toujours intéressé par de nouvelles opportunités et projets passionnants. Que vous ayez une question ou que vous vouliez simplement dire bonjour, n'hésitez pas à me contacter.",
-    "nameLabel": "Nom",
-    "namePlaceholder": "Votre nom",
-    "emailLabel": "Email",
-    "emailPlaceholder": "votre.email@exemple.com",
-    "subjectLabel": "Sujet",
-    "subjectPlaceholder": "De quoi souhaitez-vous discuter ?",
-    "messageLabel": "Message",
-    "messagePlaceholder": "Parlez-moi de votre projet ou de votre demande...",
-    "sendButton": "Envoyer le message",
-    "sending": "Envoi en cours...",
-    "sendingMessage": "Envoi du message...",
-    "successMessage": "Message envoyé avec succès ! Je vous répondrai bientôt.",
-    "errorMessage": "Échec de l'envoi du message. Veuillez réessayer ou me contacter directement par email.",
-    "configError": "La configuration EmailJS est manquante. Veuillez vérifier vos variables d'environnement.",
-    "socialTitle": "Ou connectez-vous avec moi directement",
-    "email": "Email",
-    "linkedin": "LinkedIn",
-    "malt": "Malt",
-    "github": "GitHub"
+    "title": "Une mission à me confier ?",
+    "text": "Je suis disponible, en full remote ou à Lyon. Je travaille seul : vous parlez directement à la personne qui code.",
+    "phone": "Téléphone",
+    "phoneNumber": "06 52 07 69 60",
+    "email": "E-mail",
+    "call": "Appeler",
+    "write": "Écrire",
+    "open": "Ouvrir",
+    "photo": "Portrait de Messaoud Zouggab"
   },
-  "Footer": {
-    "copyright": "Tous droits réservés."
+  "Plan": {
+    "title": "Je construis des produits web, du besoin à la <frame>mise en ligne</frame>.",
+    "tag": "production",
+    "drawing": {
+      "alt": "Vue éclatée d’un produit web en quatre couches : interface, API, données et mise en ligne.",
+      "layers": [
+        "Interface",
+        "API",
+        "Données",
+        "Mise en ligne"
+      ]
+    },
+    "index": "Trois produits, de la conception à la production.",
+    "figures": {
+      "homeParts": [
+        "Calendrier de l’équipe",
+        "Élèves à suivre en priorité"
+      ]
+    },
+    "parts": {
+      "adherence": [
+        [
+          "Interface",
+          "Next.js, React, TypeScript"
+        ],
+        [
+          "Données",
+          "PostgreSQL, Drizzle"
+        ],
+        [
+          "Paiement",
+          "Stripe"
+        ],
+        [
+          "Assistant IA",
+          "En production, plus de 50 outils"
+        ],
+        [
+          "Livraison",
+          "48 mises en production en novembre 2026"
+        ],
+        [
+          "Tests",
+          "Plus de 10 000, automatisés"
+        ]
+      ],
+      "clicsteer": [
+        [
+          "Interface",
+          "React, TypeScript"
+        ],
+        [
+          "API",
+          "NestJS, documentée avec Swagger"
+        ],
+        [
+          "Données",
+          "PostgreSQL"
+        ],
+        [
+          "Intégration",
+          "GitHub Actions"
+        ],
+        [
+          "Déploiement",
+          "Docker"
+        ],
+        [
+          "Tests",
+          "Plus de 2 000, automatisés"
+        ]
+      ],
+      "creancia": [
+        [
+          "Interface",
+          "Next.js, React, TypeScript"
+        ],
+        [
+          "Données",
+          "PostgreSQL, Prisma"
+        ],
+        [
+          "Paiement",
+          "Stripe"
+        ],
+        [
+          "Documents",
+          "Dépôt des pièces"
+        ],
+        [
+          "Signature",
+          "Électronique, avec Yousign"
+        ],
+        [
+          "Tests",
+          "Plus de 450, automatisés"
+        ]
+      ]
+    }
   },
-  "EasterEgg": {
-    "greeting": "Salut",
-    "and": "&",
-    "message1": "Comme je t'ai dit, j'ai envie de taffer chez {company} depuis 2018 mais j'étais manutentionnaire.. Mais là! Je suis Développeur Web Fullstack depuis 2 ans et je suis prêt à rejoindre l'aventure Camino TV.",
-    "message2": "Je suis d'accord avec ce que t'as dit sur le live recrutement, sur la notion de communication qu'il faut avoir dans la vie et pas seulement au travail.",
-    "message3": "Hâte de partager ensemble",
-    "closing": "LONGUE VIE À NOUS TOUS !"
+  "Viewer": {
+    "home": {
+      "text": "Les pages se ressemblaient trop. Chaque rubrique a son encart, et les élèves à suivre ressortent.",
+      "alt": "Accueil du coach : calendrier de l’équipe, élèves à regarder en priorité et paiements à traiter."
+    }
   }
 }
