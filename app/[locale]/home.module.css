@@ -308,6 +308,17 @@
   margin-top: 0.25rem;
 }
 
+/* Témoignage. */
+.quote {
+  padding-block: 1.75rem;
+  border-top: 1px solid var(--line);
+}
+
+.quote:first-child {
+  padding-top: 0;
+  border-top: 0;
+}
+
 .mark .number {
   position: absolute;
   top: -0.75rem;

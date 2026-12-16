@@ -24,7 +24,8 @@
       "name": "Adhérence",
       "role": "Founder and sole developer",
       "period": "Since May 2026",
-      "text": "A fitness coaching SaaS built from scratch: programmes, nutrition, bookings and subscriptions."
+      "text": "A fitness coaching SaaS built from scratch: programmes, nutrition, bookings and subscriptions.",
+      "more": "Read the Adhérence case study"
     },
     "clicsteer": {
       "name": "ClicSteer",
@@ -221,66 +222,153 @@
       "alt": "Coach home page: team calendar, clients to check first and payments to handle."
     }
   },
-  "Creancia": {
-    "metaTitle": "Vehicle claims management app for garages: Créancia",
-    "metaDescription": "Case study: a vehicle claims management app for garages, delivered in 8 weeks. Documents created automatically, electronic signature and claim tracking.",
-    "title": "A vehicle claims management app for garages",
-    "intro": "Créancia tracks a vehicle claim from the moment a garage creates it until the insurer pays. I designed and built the application on my own, in 8 weeks, for an owner of several garages near Lyon, France.",
+  "CaseStudies": {
     "back": "See the other projects",
-    "before": {
-      "title": "Before",
-      "texts": [
-        "After a broken windscreen or an accident, a garage’s customer can assign their claim to the garage: the insurer then pays the garage instead of the policyholder. This takes several signed documents for every vehicle.",
-        "My client printed them and had them signed on paper, one claim at a time. To get paid, he sent his bank details, and the payer had to add him as a payee before making the transfer."
-      ]
-    },
-    "challenge": {
-      "title": "The hardest part",
-      "texts": [
-        "The hardest part was not the code but the trade. I did not know the steps of a claim, the documents to be signed or what makes a file complete.",
-        "I had to understand all of that with my client before turning it into screens and rules."
-      ]
-    },
-    "steps": {
-      "title": "How a claim moves forward",
-      "texts": [
-        "The application handles two types of claims: broken glass and bodywork."
-      ],
-      "list": [
-        [
-          "The garage creates the claim",
-          "It enters the vehicle, the customer, the insurer and the date of the incident, then adds supporting files: roadworthiness test, insurance, accident report. If required information is missing, the claim cannot be sent."
-        ],
-        [
-          "The documents create themselves",
-          "The application fills in three PDFs: the repair order, the claim assignment agreement and the notice for the insurer."
-        ],
-        [
-          "The customer signs online",
-          "They receive the three documents by email, through Yousign. If the request expires or is cancelled, the garage can send it again."
-        ],
-        [
-          "The claim updates itself",
-          "As soon as they are signed, the documents are filed with the claim and its status changes, with nothing to do by hand."
-        ],
-        [
-          "The Créancia team takes over",
-          "It checks the claim with the insurer, sends the invoice and tracks the payment. The garage sees every step and can message the team from the claim."
+    "adherence": {
+      "metaTitle": "Building a fitness coaching SaaS: Adhérence case study",
+      "metaDescription": "Case study: how I designed and built Adhérence on my own, a fitness coaching SaaS now in production and used by several personal trainers.",
+      "title": "A fitness coaching SaaS built from scratch",
+      "intro": "Adhérence brings a personal trainer’s programmes, nutrition, bookings and payments together. I designed and built it on my own, and it is in production.",
+      "before": {
+        "title": "Why",
+        "texts": [
+          "I have personal trainers around me, and I wanted to make their working life easier.",
+          "Their tools were scattered: programmes in Word or Excel, conversations on WhatsApp, and manual reminders about payments and remaining sessions."
         ]
-      ]
+      },
+      "challenge": {
+        "title": "The hardest part",
+        "texts": [
+          "Understanding the trade. Fitness coaching is not my background, just as vehicle claims were not when I built Créancia.",
+          "So I built the application with feedback from trainers who use it, and I still do."
+        ]
+      },
+      "steps": {
+        "title": "From programme to payment",
+        "texts": [
+          "The trainer and the client each have their own area, linked to the other."
+        ],
+        "list": [
+          [
+            "The trainer prepares the programme",
+            "They start from a template or a blank page, set targets for each exercise, then assign it to a client."
+          ],
+          [
+            "The client follows the session on their phone",
+            "They see their targets, the weight they used last time and their rest time. The programme stays available offline."
+          ],
+          [
+            "The trainer sees who is dropping off",
+            "A client with no activity for 10 days is flagged automatically. Sessions, weight, nutrition and the latest check-in fit on one screen."
+          ],
+          [
+            "Sessions are booked online",
+            "Clients book free slots and get a reminder before each appointment."
+          ],
+          [
+            "Payments are tracked",
+            "The trainer sees who has paid and who is late, and the application sends the reminders for them."
+          ]
+        ]
+      },
+      "result": {
+        "title": "Now",
+        "texts": [
+          "Adhérence is in production and used by several trainers. I keep improving it, with 48 production releases in November 2026 alone."
+        ]
+      },
+      "testimonials": {
+        "title": "What trainers say",
+        "source": "See the testimonials on adherence.coach (translated from French)",
+        "list": [
+          {
+            "name": "Reida Rabah",
+            "role": "Personal trainer, Lyon",
+            "quote": [
+              "“Before, I ran everything on Word and WhatsApp, and I had to chase my clients every time about payments and how many sessions they had left.",
+              "Now they know where they stand, and their program is laid out in full detail.",
+              "It covers everything, and honestly, it saves me time.”"
+            ]
+          },
+          {
+            "name": "William Marimoutou",
+            "role": "Personal trainer, Lyon",
+            "quote": [
+              "“When I’m with a client, I open today’s session, review what was done in the previous one and adjust on the spot if they hit the goals we set.",
+              "Before, I did everything on my own in Excel spreadsheets.",
+              "And it’s easy to pick up, on a computer or a phone.”"
+            ]
+          }
+        ]
+      },
+      "build": {
+        "title": "What I built",
+        "texts": [
+          "The whole application: the trainer’s area, the client’s area, subscriptions and the public website.",
+          "It also includes an AI assistant. The trainer writes what they want to do, the assistant prepares it, and nothing changes without their approval."
+        ]
+      }
     },
-    "result": {
-      "title": "Now",
-      "texts": [
-        "There are no more documents to print or have signed on paper. Garages pay for the service by card, with Stripe, without exchanging bank details.",
-        "Checks with the insurer are still done by a person. For the rest, my client has less to check and can handle more claims."
-      ]
-    },
-    "build": {
-      "title": "What I built",
-      "texts": [
-        "One area for garages, another for the Créancia team, and messaging between the two. Every status change is kept in a history, so you know who did what, and when."
-      ]
+    "creancia": {
+      "metaTitle": "Vehicle claims management app for garages: Créancia",
+      "metaDescription": "Case study: a vehicle claims management app for garages, delivered in 8 weeks. Documents created automatically, electronic signature and claim tracking.",
+      "title": "A vehicle claims management app for garages",
+      "intro": "Créancia tracks a vehicle claim from the moment a garage creates it until the insurer pays. I designed and built the application on my own, in 8 weeks, for an owner of several garages near Lyon, France.",
+      "before": {
+        "title": "Before",
+        "texts": [
+          "After a broken windscreen or an accident, a garage’s customer can assign their claim to the garage: the insurer then pays the garage instead of the policyholder. This takes several signed documents for every vehicle.",
+          "My client printed them and had them signed on paper, one claim at a time. To get paid, he sent his bank details, and the payer had to add him as a payee before making the transfer."
+        ]
+      },
+      "challenge": {
+        "title": "The hardest part",
+        "texts": [
+          "The hardest part was not the code but the trade. I did not know the steps of a claim, the documents to be signed or what makes a file complete.",
+          "I had to understand all of that with my client before turning it into screens and rules."
+        ]
+      },
+      "steps": {
+        "title": "How a claim moves forward",
+        "texts": [
+          "The application handles two types of claims: broken glass and bodywork."
+        ],
+        "list": [
+          [
+            "The garage creates the claim",
+            "It enters the vehicle, the customer, the insurer and the date of the incident, then adds supporting files: roadworthiness test, insurance, accident report. If required information is missing, the claim cannot be sent."
+          ],
+          [
+            "The documents create themselves",
+            "The application fills in three PDFs: the repair order, the claim assignment agreement and the notice for the insurer."
+          ],
+          [
+            "The customer signs online",
+            "They receive the three documents by email, through Yousign. If the request expires or is cancelled, the garage can send it again."
+          ],
+          [
+            "The claim updates itself",
+            "As soon as they are signed, the documents are filed with the claim and its status changes, with nothing to do by hand."
+          ],
+          [
+            "The Créancia team takes over",
+            "It checks the claim with the insurer, sends the invoice and tracks the payment. The garage sees every step and can message the team from the claim."
+          ]
+        ]
+      },
+      "result": {
+        "title": "Now",
+        "texts": [
+          "There are no more documents to print or have signed on paper. Garages pay for the service by card, with Stripe, without exchanging bank details.",
+          "Checks with the insurer are still done by a person. For the rest, my client has less to check and can handle more claims."
+        ]
+      },
+      "build": {
+        "title": "What I built",
+        "texts": [
+          "One area for garages, another for the Créancia team, and messaging between the two. Every status change is kept in a history, so you know who did what, and when."
+        ]
+      }
     }
   }
 }
