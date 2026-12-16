@@ -35,7 +35,21 @@
       "name": "Créancia",
       "role": "Mission freelance, seul développeur",
       "period": "Octobre à décembre 2025",
-      "text": "Une application de suivi des dossiers de sinistre, pour un propriétaire de garages de la région lyonnaise. Livrée en 8 semaines."
+      "text": "Une application de suivi des dossiers de sinistre, pour un propriétaire de garages de la région lyonnaise. Livrée en 8 semaines.",
+      "story": [
+        [
+          "Avant",
+          "Il imprimait les documents de chaque dossier et les faisait signer sur papier. Pour être payé, il envoyait son RIB, et il fallait l’ajouter comme bénéficiaire avant de faire le virement."
+        ],
+        [
+          "Le plus dur",
+          "Comprendre un métier que je ne connaissais pas : les étapes d’un dossier de sinistre, les documents à faire signer et ce qu’il faut pour qu’il soit complet."
+        ],
+        [
+          "Maintenant",
+          "S’il manque une information obligatoire, le dossier ne part pas. Sinon, les trois documents à signer sont créés et envoyés par Yousign, et le dossier se met à jour dès la signature. Les garages paient par carte, avec Stripe. Mon client a moins de vérifications à faire et peut traiter plus de dossiers."
+        ]
+      ]
     }
   },
   "Background": {
@@ -149,7 +163,7 @@
         ],
         [
           "Signature",
-          "Électronique"
+          "Électronique, avec Yousign"
         ],
         [
           "Tests",

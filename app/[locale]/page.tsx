@@ -202,6 +202,16 @@ export default function Home({ params }: { params: Promise<{ locale: string }> }
             </div>
             <div className={s.content}>
               <p className="max-w-[46ch] text-2xl leading-snug">{projects(`${id}.text`)}</p>
+              {projects.has(`${id}.story`) && (
+                <div className="mt-8 max-w-[62ch] space-y-5">
+                  {(projects.raw(`${id}.story`) as [string, string][]).map(([title, text]) => (
+                    <div key={title}>
+                      <h3 className="text-2xl">{title}</h3>
+                      <p className="mt-1">{text}</p>
+                    </div>
+                  ))}
+                </div>
+              )}
               {parts(id)}
               {url && visit(site, url)}
             </div>

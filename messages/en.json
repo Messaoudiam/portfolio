@@ -35,7 +35,21 @@
       "name": "Créancia",
       "role": "Freelance project, sole developer",
       "period": "October to December 2025",
-      "text": "An application to track vehicle claims, for an owner of several garages near Lyon. Delivered in 8 weeks."
+      "text": "An application to track vehicle claims, for an owner of several garages near Lyon. Delivered in 8 weeks.",
+      "story": [
+        [
+          "Before",
+          "He printed the documents for every claim and had them signed on paper. To get paid, he sent his bank details, and the payer had to add him as a payee before making the transfer."
+        ],
+        [
+          "The hardest part",
+          "Understanding a trade I knew nothing about: the steps of a vehicle claim, the documents to be signed and what makes a file complete."
+        ],
+        [
+          "Now",
+          "If required information is missing, the claim cannot be sent. Otherwise, the three documents to sign are created and sent through Yousign, and the claim updates as soon as they are signed. Garages pay by card, with Stripe. My client has less to check and can handle more claims."
+        ]
+      ]
     }
   },
   "Background": {
@@ -149,7 +163,7 @@
         ],
         [
           "Signature",
-          "Electronic"
+          "Electronic, with Yousign"
         ],
         [
           "Tests",
