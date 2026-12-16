@@ -33,6 +33,22 @@ export default function Home({ params }: { params: Promise<{ locale: string }> }
   const background = useTranslations("Background");
   const contact = useTranslations("Contact");
 
+  const contacts = [
+    { label: contact("phone"), value: contact("phoneNumber"), action: contact("call"), href: `tel:${SITE.phone}` },
+    ...(SITE.contactAddress
+      ? [
+          {
+            label: contact("email"),
+            value: SITE.contactAddress,
+            action: contact("write"),
+            href: `mailto:${SITE.contactAddress}`,
+          },
+        ]
+      : []),
+    { label: "LinkedIn", value: "messaoud-zouggab", action: contact("open"), href: SITE.linkedin },
+    { label: "GitHub", value: "Messaoudiam", action: contact("open"), href: SITE.github },
+  ];
+
   const parts = (id: string) => (
     <dl className={`${s.parts} mt-8`}>
       {(plan.raw(`parts.${id}`) as [string, string][]).map(([name, value]) => (
@@ -250,22 +266,17 @@ export default function Home({ params }: { params: Promise<{ locale: string }> }
           <div className={s.content}>
             <h2 className="text-[clamp(2.5rem,5vw,4.25rem)] leading-tight">{contact("title")}</h2>
             <p className="mt-4 max-w-[52ch] text-lg">{contact("text")}</p>
-            <div className="mt-8 flex flex-wrap items-center gap-x-7 gap-y-3">
-              <a href={`tel:${SITE.phone}`} className={s.primary}>
-                {contact("phone")}
-              </a>
-              {SITE.contactAddress && (
-                <a href={`mailto:${SITE.contactAddress}`} className={`${s.link} py-2`}>
-                  {contact("email")}
-                </a>
-              )}
-              <a href={SITE.linkedin} target="_blank" rel="noopener" className={`${s.link} py-2`}>
-                {contact("linkedin")}
-              </a>
-              <a href={SITE.github} target="_blank" rel="noopener" className={`${s.link} py-2`}>
-                {contact("github")}
-              </a>
-            </div>
+            <ul className={`${s.index} ${s.contacts} mt-10`}>
+              {contacts.map(({ label, value, action, href }) => (
+                <li key={href}>
+                  <a href={href} {...(href.startsWith("https") && { target: "_blank", rel: "noopener" })}>
+                    <span className={s.mono}>{label}</span>
+                    <span className={s.contactValue}>{value}</span>
+                    <span className={`${s.mono} ${s.contactAction}`}>{action}</span>
+                  </a>
+                </li>
+              ))}
+            </ul>
           </div>
         </div>
       </footer>

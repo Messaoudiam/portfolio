@@ -20,6 +20,6 @@ npm run dev
 | Les liens | `lib/site.ts` et `app/[locale]/page.tsx` |
 | Le dessin du haut de page | `app/components/ProductDrawing.tsx` |
 | L’adresse de contact | variable d’environnement `CONTACT_ADDRESS` (facultative : sans elle, le lien e-mail ne s’affiche pas) |
-| Le numéro de téléphone | `phone` dans `lib/site.ts` et `Contact.phone` dans `messages/` |
+| Le numéro de téléphone | `phone` dans `lib/site.ts` et `Contact.phoneNumber` dans `messages/` |
 
 Les captures d’Adhérence ne montrent que des données fictives.

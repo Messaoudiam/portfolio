@@ -67,10 +67,12 @@
   "Contact": {
     "title": "Une mission à me confier ?",
     "text": "Je suis disponible, en full remote ou à Lyon. Je travaille seul : vous parlez directement à la personne qui code.",
-    "phone": "M’appeler : 06 52 07 69 60",
-    "email": "M’écrire un e-mail",
-    "linkedin": "M’écrire sur LinkedIn",
-    "github": "Voir mon GitHub",
+    "phone": "Téléphone",
+    "phoneNumber": "06 52 07 69 60",
+    "email": "E-mail",
+    "call": "Appeler",
+    "write": "Écrire",
+    "open": "Ouvrir",
     "photo": "Portrait de Messaoud Zouggab"
   },
   "Plan": {

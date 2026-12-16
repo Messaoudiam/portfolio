@@ -180,6 +180,40 @@
   background: var(--wash);
 }
 
+/* Moyens de contact : mêmes lignes que les projets, la première (le téléphone) est pleine. */
+.contacts a {
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: center;
+  padding-inline: 1rem;
+}
+
+.contactValue {
+  grid-row: 2;
+  grid-column: 1 / -1;
+  font-size: 1.0625rem;
+  font-weight: 600;
+  line-height: 1.4;
+  overflow-wrap: anywhere;
+  color: var(--title);
+}
+
+.contactAction {
+  text-decoration: underline;
+  text-underline-offset: 0.3em;
+}
+
+.contacts li:first-child a {
+  background: var(--ink);
+}
+
+.contacts li:first-child a:hover {
+  background: var(--title);
+}
+
+.contacts li:first-child span {
+  color: #fff;
+}
+
 /* Nomenclature : ce dont le projet est fait. */
 .parts {
   display: grid;
@@ -266,6 +300,16 @@
   .index a {
     grid-template-columns: 12rem minmax(0, 1fr) auto;
     align-items: baseline;
+  }
+
+  .contacts a {
+    grid-template-columns: 8rem minmax(0, 1fr) auto;
+  }
+
+  .contactValue {
+    grid-row: auto;
+    grid-column: auto;
+    font-size: 1.1875rem;
   }
 }
 
