@@ -66,6 +66,17 @@
   padding-block: 0 3rem;
 }
 
+/* Métier, en tête du titre. */
+.job {
+  display: block;
+  margin-bottom: 1.25rem;
+  font-family: var(--font-instrument), system-ui, sans-serif;
+  font-size: 1.25rem;
+  font-weight: 600;
+  line-height: 1.4;
+  letter-spacing: 0;
+}
+
 /* Mot encadré du titre, comme un objet sélectionné sur un plan. */
 .selected {
   position: relative;
@@ -108,6 +119,11 @@
   letter-spacing: 0;
   color: #fff;
   background: var(--ink);
+}
+
+/* Texte décoratif : posé ici pour que le titre se lise sans lui dans le HTML. */
+.tag::before {
+  content: attr(data-tag);
 }
 
 /* Papier quadrillé. */
@@ -277,6 +293,19 @@
   line-height: 1;
   color: #fff;
   background: var(--ink);
+}
+
+/* Étapes numérotées d'une étude de cas. */
+.steps > li {
+  display: grid;
+  grid-template-columns: 1.5rem minmax(0, 1fr);
+  gap: 1rem;
+  padding-block: 1.25rem;
+  border-top: 1px solid var(--line);
+}
+
+.steps .number {
+  margin-top: 0.25rem;
 }
 
 .mark .number {

@@ -3,7 +3,11 @@ import { setRequestLocale } from "next-intl/server";
 import Image from "next/image";
 import Link from "next/link";
 import { use } from "react";
+import ContactFooter from "@/app/components/ContactFooter";
+import Parts from "@/app/components/Parts";
 import ProductDrawing from "@/app/components/ProductDrawing";
+import SiteHeader from "@/app/components/SiteHeader";
+import { ProfileData } from "@/app/components/StructuredData";
 import { mono, serif } from "@/lib/fonts";
 import { SITE } from "@/lib/site";
 import s from "./home.module.css";
@@ -17,48 +21,19 @@ const HOME_MARKS = [
 const INDEX = ["adherence", "clicsteer", "creancia"] as const;
 
 const OTHERS = [
-  { id: "clicsteer", site: "clicsteer.com", url: "https://clicsteer.com" },
-  { id: "creancia", site: null, url: null },
+  { id: "clicsteer", site: "clicsteer.com", url: "https://clicsteer.com", page: null },
+  { id: "creancia", site: null, url: null, page: "/creancia" },
 ] as const;
 
 export default function Home({ params }: { params: Promise<{ locale: string }> }) {
   const { locale } = use(params);
   setRequestLocale(locale);
-  const otherLocale = locale === "fr" ? "en" : "fr";
   const plan = useTranslations("Plan");
-  const nav = useTranslations("Nav");
   const hero = useTranslations("Hero");
   const viewer = useTranslations("Viewer");
   const projects = useTranslations("Projects");
   const background = useTranslations("Background");
   const contact = useTranslations("Contact");
-
-  const contacts = [
-    { label: contact("phone"), value: contact("phoneNumber"), action: contact("call"), href: `tel:${SITE.phone}` },
-    ...(SITE.contactAddress
-      ? [
-          {
-            label: contact("email"),
-            value: SITE.contactAddress,
-            action: contact("write"),
-            href: `mailto:${SITE.contactAddress}`,
-          },
-        ]
-      : []),
-    { label: "LinkedIn", value: "Messaoud ZOUGGAB", action: contact("open"), href: SITE.linkedin },
-    { label: "GitHub", value: "Messaoudiam", action: contact("open"), href: SITE.github },
-  ];
-
-  const parts = (rows: [string, string][], className = "mt-8") => (
-    <dl className={`${s.parts} ${className}`}>
-      {rows.map(([name, value]) => (
-        <div key={name}>
-          <dt className={s.mono}>{name}</dt>
-          <dd>{value}</dd>
-        </div>
-      ))}
-    </dl>
-  );
 
   const visit = (site: string, url: string) => (
     <p className="mt-2">
@@ -70,28 +45,8 @@ export default function Home({ params }: { params: Promise<{ locale: string }> }
 
   return (
     <div className={`${serif.variable} ${mono.variable} ${s.sheet}`}>
-      <header className={`${s.frame} flex flex-wrap items-center justify-between gap-x-8 py-4`}>
-        <p className="font-semibold">{SITE.name}</p>
-        <nav aria-label={nav("label")} className="-mx-2 flex flex-wrap items-center text-base">
-          <a href="#projets" className="p-2 underline-offset-4 hover:underline">
-            {nav("projects")}
-          </a>
-          <a href="#parcours" className="p-2 underline-offset-4 hover:underline">
-            {nav("background")}
-          </a>
-          <a href="#contact" className="p-2 underline-offset-4 hover:underline">
-            {nav("contact")}
-          </a>
-          <Link
-            href={`/${otherLocale}`}
-            hrefLang={otherLocale}
-            lang={otherLocale}
-            className="p-2 underline underline-offset-4"
-          >
-            {nav("otherLanguage")}
-          </Link>
-        </nav>
-      </header>
+      <ProfileData locale={locale} />
+      <SiteHeader locale={locale} />
 
       <main className={s.frame}>
         <section className={`${s.row} ${s.hero}`}>
@@ -114,13 +69,12 @@ export default function Home({ params }: { params: Promise<{ locale: string }> }
           </div>
           <div className={s.content}>
             <h1 className="max-w-[15ch] text-[clamp(2.75rem,6.4vw,5.5rem)] leading-[1.08]">
+              <span className={s.job}>{hero("job")}</span>{" "}
               {plan.rich("title", {
                 frame: (chunks) => (
                   <span className={s.selected}>
                     {chunks}
-                    <span aria-hidden="true" className={s.tag}>
-                      {plan("tag")}
-                    </span>
+                    <span aria-hidden="true" className={s.tag} data-tag={plan("tag")} />
                   </span>
                 ),
               })}
@@ -169,7 +123,7 @@ export default function Home({ params }: { params: Promise<{ locale: string }> }
           </div>
           <div className={s.content}>
             <p className="max-w-[46ch] text-2xl leading-snug">{projects("adherence.text")}</p>
-            {parts(plan.raw("parts.adherence"))}
+            <Parts rows={plan.raw("parts.adherence")} />
             {visit("adherence.coach", "https://www.adherence.coach")}
             <figure className="mt-12">
               <div className={s.plate}>
@@ -207,7 +161,7 @@ export default function Home({ params }: { params: Promise<{ locale: string }> }
           </div>
         </section>
 
-        {OTHERS.map(({ id, site, url }) => (
+        {OTHERS.map(({ id, site, url, page }) => (
           <section key={id} aria-labelledby={id} className={s.row}>
             <div className={s.rail}>
               <h2 id={id} className="text-4xl leading-tight">
@@ -228,8 +182,15 @@ export default function Home({ params }: { params: Promise<{ locale: string }> }
                   ))}
                 </div>
               )}
-              {parts(plan.raw(`parts.${id}`))}
+              <Parts rows={plan.raw(`parts.${id}`)} />
               {url && visit(site, url)}
+              {page && (
+                <p className="mt-2">
+                  <Link href={`/${locale}${page}`} className={`${s.link} inline-block py-3`}>
+                    {projects(`${id}.more`)}
+                  </Link>
+                </p>
+              )}
             </div>
           </section>
         ))}
@@ -256,38 +217,17 @@ export default function Home({ params }: { params: Promise<{ locale: string }> }
             </div>
             <div>
               <h3 className="text-2xl">{background("tools")}</h3>
-              {parts(background.raw("toolsList"), "mt-4")}
+              <Parts rows={background.raw("toolsList")} className="mt-4" />
             </div>
             <div>
               <h3 className="text-2xl">{background("languages")}</h3>
-              {parts(background.raw("languagesList"), `${s.languages} mt-4`)}
+              <Parts rows={background.raw("languagesList")} className={`${s.languages} mt-4`} />
             </div>
           </div>
         </section>
       </main>
 
-      <footer id="contact" className={s.frame}>
-        <div className={s.row}>
-          <div className={s.rail}>
-            <p className={s.mono}>{nav("contact")}</p>
-          </div>
-          <div className={s.content}>
-            <h2 className="text-[clamp(2.5rem,5vw,4.25rem)] leading-tight">{contact("title")}</h2>
-            <p className="mt-4 max-w-[52ch] text-lg">{contact("text")}</p>
-            <ul className={`${s.index} ${s.contacts} mt-10`}>
-              {contacts.map(({ label, value, action, href }) => (
-                <li key={href}>
-                  <a href={href} {...(href.startsWith("https") && { target: "_blank", rel: "noopener" })}>
-                    <span className={s.mono}>{label}</span>
-                    <span className={s.contactValue}>{value}</span>
-                    <span className={`${s.mono} ${s.contactAction}`}>{action}</span>
-                  </a>
-                </li>
-              ))}
-            </ul>
-          </div>
-        </div>
-      </footer>
+      <ContactFooter />
     </div>
   );
 }

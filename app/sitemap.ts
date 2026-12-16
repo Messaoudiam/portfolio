@@ -1,8 +1,14 @@
 import type { MetadataRoute } from "next";
-import { routing } from "@/i18n/routing";
+import { localizedPaths } from "@/lib/metadata";
 import { SITE } from "@/lib/site";
 
+const PAGES = ["", "/creancia"];
+
 export default function sitemap(): MetadataRoute.Sitemap {
-  const languages = Object.fromEntries(routing.locales.map((locale) => [locale, `${SITE.url}/${locale}`]));
-  return routing.locales.map((locale) => ({ url: languages[locale], alternates: { languages } }));
+  return PAGES.flatMap((page) => {
+    const languages = Object.fromEntries(
+      Object.entries(localizedPaths(page)).map(([locale, path]) => [locale, `${SITE.url}${path}`]),
+    );
+    return Object.values(languages).map((url) => ({ url, alternates: { languages } }));
+  });
 }

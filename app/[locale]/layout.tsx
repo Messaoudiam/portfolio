@@ -4,8 +4,8 @@ import { getTranslations, setRequestLocale } from "next-intl/server";
 import { notFound } from "next/navigation";
 import { routing } from "@/i18n/routing";
 import { sans } from "@/lib/fonts";
+import { pageMetadata } from "@/lib/metadata";
 import { SITE } from "@/lib/site";
-import StructuredData from "../components/StructuredData";
 import "../globals.css";
 
 type Props = {
@@ -21,29 +21,10 @@ export async function generateMetadata({ params }: Omit<Props, "children">): Pro
   const { locale } = await params;
   if (!hasLocale(routing.locales, locale)) notFound();
   const t = await getTranslations({ locale, namespace: "Meta" });
-  const title = t("title");
-  const description = t("description");
-  const image = { url: `/og-${locale}.png`, width: 1200, height: 630, alt: title };
-
   return {
-    title,
-    description,
+    ...pageMetadata({ locale, title: t("title"), description: t("description") }),
     authors: [{ name: SITE.name, url: SITE.url }],
     metadataBase: new URL(SITE.url),
-    alternates: {
-      canonical: `/${locale}`,
-      languages: { fr: "/fr", en: "/en", "x-default": "/fr" },
-    },
-    openGraph: {
-      title,
-      description,
-      url: `/${locale}`,
-      siteName: SITE.name,
-      locale: locale === "fr" ? "fr_FR" : "en_US",
-      type: "website",
-      images: [image],
-    },
-    twitter: { card: "summary_large_image", title, description, images: [image] },
     icons: { icon: ["/favicon-32x32.png", "/favicon-16x16.png"], apple: "/apple-touch-icon.png" },
     manifest: "/site.webmanifest",
     verification: { google: "ZqDaAPUmdgXcANz4HCKE2NN07SL-PjKkPF5PRWvEI6Y" },
@@ -57,10 +38,7 @@ export default async function LocaleLayout({ children, params }: Props) {
 
   return (
     <html lang={locale} className={sans.variable}>
-      <body>
-        <StructuredData locale={locale} />
-        {children}
-      </body>
+      <body>{children}</body>
     </html>
   );
 }
