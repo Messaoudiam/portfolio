@@ -1,6 +1,6 @@
 {
   "Meta": {
-    "title": "Messaoud Zouggab, développeur fullstack TypeScript freelance",
+    "title": "Développeur fullstack freelance à Lyon | Messaoud Zouggab",
     "description": "Développeur fullstack freelance à Lyon et en full remote : React, Next.js, Node.js, NestJS. Je construis des produits web, du besoin à la mise en ligne.",
     "jobTitle": "Développeur fullstack TypeScript"
   },
@@ -12,7 +12,8 @@
     "otherLanguage": "English"
   },
   "Hero": {
-    "intro": "Développeur fullstack TypeScript en freelance : React, Next.js, Node.js et NestJS. En full remote ou à Lyon.",
+    "job": "Développeur fullstack freelance à Lyon",
+    "intro": "Je travaille en TypeScript, avec React, Next.js, Node.js et NestJS. En full remote ou à Lyon.",
     "contact": "Me contacter",
     "projects": "Voir les projets"
   },
@@ -49,7 +50,8 @@
           "Maintenant",
           "S’il manque une information obligatoire, le dossier ne part pas. Sinon, les trois documents à signer sont créés et envoyés par Yousign, et le dossier se met à jour dès la signature. Les garages paient par carte, avec Stripe. Mon client a moins de vérifications à faire et peut traiter plus de dossiers."
         ]
-      ]
+      ],
+      "more": "Lire l’étude de cas Créancia"
     }
   },
   "Background": {
@@ -217,6 +219,68 @@
     "home": {
       "text": "Les pages se ressemblaient trop. Chaque rubrique a son encart, et les élèves à suivre ressortent.",
       "alt": "Accueil du coach : calendrier de l’équipe, élèves à regarder en priorité et paiements à traiter."
+    }
+  },
+  "Creancia": {
+    "metaTitle": "Application de gestion de sinistres pour garages : Créancia",
+    "metaDescription": "Étude de cas : une application de gestion de sinistres pour garages, livrée en 8 semaines. Documents créés automatiquement, signature électronique, suivi.",
+    "title": "Une application de gestion de sinistres pour garages",
+    "intro": "Créancia suit un dossier de sinistre automobile, de sa création par le garage jusqu’au paiement de l’assurance. J’ai conçu et développé l’application seul, en 8 semaines, pour un propriétaire de garages de la région lyonnaise.",
+    "back": "Voir les autres projets",
+    "before": {
+      "title": "Avant",
+      "texts": [
+        "Après un bris de glace ou un accident, le client d’un garage peut lui céder sa créance : l’assurance règle alors le garage, et non l’assuré. Cela demande plusieurs documents signés pour chaque véhicule.",
+        "Mon client les imprimait et les faisait signer sur papier, dossier par dossier. Pour être payé, il envoyait son RIB, et il fallait l’ajouter comme bénéficiaire avant de faire le virement."
+      ]
+    },
+    "challenge": {
+      "title": "Le plus dur",
+      "texts": [
+        "Le plus dur n’était pas le code, mais le métier. Je ne connaissais ni les étapes d’un dossier, ni les documents à faire signer, ni ce qu’il faut pour qu’un dossier soit complet.",
+        "Il a fallu comprendre tout cela avec mon client avant de le traduire en écrans et en règles."
+      ]
+    },
+    "steps": {
+      "title": "Le parcours d’un dossier",
+      "texts": [
+        "L’application gère deux types de sinistres : le bris de glace et la carrosserie."
+      ],
+      "list": [
+        [
+          "Le garage crée le dossier",
+          "Il saisit le véhicule, le client, l’assurance et la date du sinistre, puis ajoute les pièces : contrôle technique, assurance, constat. S’il manque une information obligatoire, le dossier ne part pas."
+        ],
+        [
+          "Les documents se créent tout seuls",
+          "L’application remplit trois PDF : l’ordre de réparation, la convention de cession de créance et la notification destinée à l’assurance."
+        ],
+        [
+          "Le client signe en ligne",
+          "Il reçoit les trois documents par e-mail, avec Yousign. Si la demande expire ou est annulée, le garage peut la renvoyer."
+        ],
+        [
+          "Le dossier se met à jour",
+          "Dès la signature, les documents signés sont rangés dans le dossier et son statut change, sans intervention."
+        ],
+        [
+          "L’équipe de Créancia prend le relais",
+          "Elle vérifie le dossier auprès de l’assurance, transmet la facture et suit le paiement. Le garage voit chaque étape et peut lui écrire depuis le dossier."
+        ]
+      ]
+    },
+    "result": {
+      "title": "Maintenant",
+      "texts": [
+        "Il n’y a plus de documents à imprimer ni à faire signer sur papier. Les garages paient le service par carte, avec Stripe, sans échange de RIB.",
+        "Les vérifications auprès de l’assurance restent faites par une personne. Pour le reste, mon client a moins de contrôles à faire et peut traiter plus de dossiers."
+      ]
+    },
+    "build": {
+      "title": "Ce que j’ai construit",
+      "texts": [
+        "Un espace pour les garages, un autre pour l’équipe de Créancia, et une messagerie entre les deux. Chaque changement de statut est gardé dans un historique : on sait qui a fait quoi, et quand."
+      ]
     }
   }
 }

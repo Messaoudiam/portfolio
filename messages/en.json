@@ -1,6 +1,6 @@
 {
   "Meta": {
-    "title": "Messaoud Zouggab, freelance full-stack TypeScript developer",
+    "title": "Freelance full-stack developer in Lyon | Messaoud Zouggab",
     "description": "Freelance full-stack developer in Lyon, France, working remotely: React, Next.js, Node.js, NestJS. I build web products, from idea to production.",
     "jobTitle": "Full-stack TypeScript developer"
   },
@@ -12,7 +12,8 @@
     "otherLanguage": "Français"
   },
   "Hero": {
-    "intro": "Freelance full-stack TypeScript developer: React, Next.js, Node.js and NestJS. Fully remote, or on site in Lyon, France.",
+    "job": "Freelance full-stack developer in Lyon, France",
+    "intro": "I work in TypeScript, with React, Next.js, Node.js and NestJS. Fully remote, or on site in Lyon.",
     "contact": "Contact me",
     "projects": "See the projects"
   },
@@ -49,7 +50,8 @@
           "Now",
           "If required information is missing, the claim cannot be sent. Otherwise, the three documents to sign are created and sent through Yousign, and the claim updates as soon as they are signed. Garages pay by card, with Stripe. My client has less to check and can handle more claims."
         ]
-      ]
+      ],
+      "more": "Read the Créancia case study"
     }
   },
   "Background": {
@@ -217,6 +219,68 @@
     "home": {
       "text": "Pages looked too much alike. Each section now has its own panel, and clients to check stand out.",
       "alt": "Coach home page: team calendar, clients to check first and payments to handle."
+    }
+  },
+  "Creancia": {
+    "metaTitle": "Vehicle claims management app for garages: Créancia",
+    "metaDescription": "Case study: a vehicle claims management app for garages, delivered in 8 weeks. Documents created automatically, electronic signature and claim tracking.",
+    "title": "A vehicle claims management app for garages",
+    "intro": "Créancia tracks a vehicle claim from the moment a garage creates it until the insurer pays. I designed and built the application on my own, in 8 weeks, for an owner of several garages near Lyon, France.",
+    "back": "See the other projects",
+    "before": {
+      "title": "Before",
+      "texts": [
+        "After a broken windscreen or an accident, a garage’s customer can assign their claim to the garage: the insurer then pays the garage instead of the policyholder. This takes several signed documents for every vehicle.",
+        "My client printed them and had them signed on paper, one claim at a time. To get paid, he sent his bank details, and the payer had to add him as a payee before making the transfer."
+      ]
+    },
+    "challenge": {
+      "title": "The hardest part",
+      "texts": [
+        "The hardest part was not the code but the trade. I did not know the steps of a claim, the documents to be signed or what makes a file complete.",
+        "I had to understand all of that with my client before turning it into screens and rules."
+      ]
+    },
+    "steps": {
+      "title": "How a claim moves forward",
+      "texts": [
+        "The application handles two types of claims: broken glass and bodywork."
+      ],
+      "list": [
+        [
+          "The garage creates the claim",
+          "It enters the vehicle, the customer, the insurer and the date of the incident, then adds supporting files: roadworthiness test, insurance, accident report. If required information is missing, the claim cannot be sent."
+        ],
+        [
+          "The documents create themselves",
+          "The application fills in three PDFs: the repair order, the claim assignment agreement and the notice for the insurer."
+        ],
+        [
+          "The customer signs online",
+          "They receive the three documents by email, through Yousign. If the request expires or is cancelled, the garage can send it again."
+        ],
+        [
+          "The claim updates itself",
+          "As soon as they are signed, the documents are filed with the claim and its status changes, with nothing to do by hand."
+        ],
+        [
+          "The Créancia team takes over",
+          "It checks the claim with the insurer, sends the invoice and tracks the payment. The garage sees every step and can message the team from the claim."
+        ]
+      ]
+    },
+    "result": {
+      "title": "Now",
+      "texts": [
+        "There are no more documents to print or have signed on paper. Garages pay for the service by card, with Stripe, without exchanging bank details.",
+        "Checks with the insurer are still done by a person. For the rest, my client has less to check and can handle more claims."
+      ]
+    },
+    "build": {
+      "title": "What I built",
+      "texts": [
+        "One area for garages, another for the Créancia team, and messaging between the two. Every status change is kept in a history, so you know who did what, and when."
+      ]
     }
   }
 }
