@@ -18,7 +18,7 @@ const INDEX = ["adherence", "clicsteer", "creancia"] as const;
 
 const OTHERS = [
   { id: "clicsteer", site: "clicsteer.com", url: "https://clicsteer.com" },
-  { id: "creancia", site: null, url: null },
+  { id: "creancia", site: "creancia.pro", url: "https://creancia.pro" },
 ] as const;
 
 export default function Home({ params }: { params: Promise<{ locale: string }> }) {
@@ -155,7 +155,7 @@ export default function Home({ params }: { params: Promise<{ locale: string }> }
                 </div>
               )}
               <Parts rows={plan.raw(`parts.${id}`)} />
-              {url && visit(site, url)}
+              {visit(site, url)}
               {id === "creancia" && caseStudy(id)}
             </div>
           </section>
@@ -168,6 +168,12 @@ export default function Home({ params }: { params: Promise<{ locale: string }> }
             </h2>
           </div>
           <div className={`${s.content} space-y-12`}>
+            <div>
+              <h3 className="text-2xl">{background("company")}</h3>
+              <p className="mt-4 font-semibold leading-snug">{background("companyName")}</p>
+              <p className={s.soft}>{background("companyText")}</p>
+              {visit("forge-agency.fr", SITE.company.url)}
+            </div>
             <div>
               <h3 className="text-2xl">{background("training")}</h3>
               <div className="mt-4 grid gap-x-12 gap-y-5 md:grid-cols-2">

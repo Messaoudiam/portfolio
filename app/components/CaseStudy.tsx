@@ -17,11 +17,13 @@ type Props = {
   site?: { name: string; url: string };
   /** Page où les témoignages ont été publiés. */
   testimonialsUrl?: string;
+  /** Étude de cas côté métier, sur le site de Forge Agency. */
+  forgeUrl: string;
   /** Illustration placée sous l'introduction. */
   figure?: React.ReactNode;
 };
 
-export default function CaseStudy({ locale, id, site, testimonialsUrl, figure }: Props) {
+export default function CaseStudy({ locale, id, site, testimonialsUrl, forgeUrl, figure }: Props) {
   const t = useTranslations(`CaseStudies.${id}`);
   const common = useTranslations("CaseStudies");
   const projects = useTranslations("Projects");
@@ -130,6 +132,10 @@ export default function CaseStudy({ locale, id, site, testimonialsUrl, figure }:
             {texts("build.texts")}
             <Parts rows={plan.raw(`parts.${id}`)} />
             <p className="pt-2">
+              <a href={forgeUrl} hrefLang="fr" target="_blank" rel="noopener" className={`${s.link} inline-block py-3`}>
+                {common("forge")}
+              </a>
+              <br />
               <Link href={`/${locale}#projets`} className={`${s.link} inline-block py-3`}>
                 {common("back")}
               </Link>

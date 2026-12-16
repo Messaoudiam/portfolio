@@ -1,6 +1,6 @@
 {
   "Meta": {
-    "title": "Freelance full-stack developer in Lyon | Messaoud Zouggab",
+    "title": "Messaoud Zouggab, full-stack React and NestJS developer",
     "description": "Freelance full-stack developer in Lyon, France, working remotely: React, Next.js, Node.js, NestJS. I build web products, from idea to production.",
     "jobTitle": "Full-stack TypeScript developer"
   },
@@ -12,7 +12,7 @@
     "otherLanguage": "Français"
   },
   "Hero": {
-    "job": "Freelance full-stack developer in Lyon, France",
+    "job": "Freelance full-stack developer",
     "intro": "I work in TypeScript, with React, Next.js, Node.js and NestJS. Fully remote, or on site in Lyon.",
     "contact": "Contact me",
     "projects": "See the projects"
@@ -34,10 +34,10 @@
       "text": "Compliance software used by more than 200 sites and 1,000 people. I chose the technologies for the new version, which two of us built."
     },
     "creancia": {
-      "name": "Créancia",
+      "name": "Creancia",
       "role": "Freelance project, sole developer",
-      "period": "October to December 2025",
-      "text": "An application to track vehicle claims, for an owner of several garages near Lyon. Delivered in 8 weeks.",
+      "period": "October 2025 to May 2026",
+      "text": "An application to track vehicle claims, for an owner of several garages near Lyon who wanted to launch his own SaaS. First version delivered in 8 weeks.",
       "story": [
         [
           "Before",
@@ -52,11 +52,14 @@
           "If required information is missing, the claim cannot be sent. Otherwise, the three documents to sign are created and sent through Yousign, and the claim updates as soon as they are signed. Garages pay by card, with Stripe. My client has less to check and can handle more claims."
         ]
       ],
-      "more": "Read the Créancia case study"
+      "more": "Read the Creancia case study"
     }
   },
   "Background": {
     "title": "Background",
+    "company": "Company",
+    "companyName": "Forge Agency, founder",
+    "companyText": "Custom business applications and SaaS products for small companies and entrepreneurs.",
     "training": "Training",
     "devops": "DevOps, Cocadmin, 2026",
     "devopsText": "Ansible, Terraform, Kubernetes and GitLab CI.",
@@ -224,9 +227,10 @@
   },
   "CaseStudies": {
     "back": "See the other projects",
+    "forge": "Read the business side on forge-agency.fr (in French)",
     "adherence": {
-      "metaTitle": "Building a fitness coaching SaaS: Adhérence case study",
-      "metaDescription": "Case study: how I designed and built Adhérence on my own, a fitness coaching SaaS now in production and used by several personal trainers.",
+      "metaTitle": "Adhérence: Next.js SaaS and AI assistant, case study",
+      "metaDescription": "Technical case study: a fitness coaching SaaS built with Next.js, Drizzle and Stripe, an offline workout log and an AI assistant with 50+ tools.",
       "title": "A fitness coaching SaaS built from scratch",
       "intro": "Adhérence brings a personal trainer’s programmes, nutrition, bookings and payments together. I designed and built it on my own, and it is in production.",
       "before": {
@@ -239,7 +243,7 @@
       "challenge": {
         "title": "The hardest part",
         "texts": [
-          "Understanding the trade. Fitness coaching is not my background, just as vehicle claims were not when I built Créancia.",
+          "Understanding the trade. Fitness coaching is not my background, just as vehicle claims were not when I built Creancia.",
           "So I built the application with feedback from trainers who use it, and I still do."
         ]
       },
@@ -305,15 +309,16 @@
         "title": "What I built",
         "texts": [
           "The whole application: the trainer’s area, the client’s area, subscriptions and the public website.",
-          "It also includes an AI assistant. The trainer writes what they want to do, the assistant prepares it, and nothing changes without their approval."
+          "Clients can log a session offline. Their entries stay on the phone, then go to the server when the connection returns. If the same exercise was changed elsewhere in the meantime, the application detects it instead of overwriting the entry.",
+          "Trainers can also tell an AI assistant what they want to do: it prepares the change, and nothing happens without their approval. To limit its cost, it only loads the tools it needs. Measured on 111 typical requests: 22% lower cost per exchange and just as many correct answers, for 1.4 seconds of extra waiting."
         ]
       }
     },
     "creancia": {
-      "metaTitle": "Vehicle claims management app for garages: Créancia",
-      "metaDescription": "Case study: a vehicle claims management app for garages, delivered in 8 weeks. Documents created automatically, electronic signature and claim tracking.",
+      "metaTitle": "Creancia: Next.js, Yousign and Stripe, technical case study",
+      "metaDescription": "Technical case study: a vehicle claims management app for garages, with Next.js, Prisma, Yousign and Stripe. First version delivered in 8 weeks.",
       "title": "A vehicle claims management app for garages",
-      "intro": "Créancia tracks a vehicle claim from the moment a garage creates it until the insurer pays. I designed and built the application on my own, in 8 weeks, for an owner of several garages near Lyon, France.",
+      "intro": "Creancia tracks a vehicle claim from the moment a garage creates it until the insurer pays. The idea came from an owner of several garages near Lyon, France, who wanted to turn it into a SaaS. I designed and built the application on my own: a first version in 8 weeks, then improvements until May 2026.",
       "before": {
         "title": "Before",
         "texts": [
@@ -351,7 +356,7 @@
             "As soon as they are signed, the documents are filed with the claim and its status changes, with nothing to do by hand."
           ],
           [
-            "The Créancia team takes over",
+            "The Creancia team takes over",
             "It checks the claim with the insurer, sends the invoice and tracks the payment. The garage sees every step and can message the team from the claim."
           ]
         ]
@@ -366,7 +371,9 @@
       "build": {
         "title": "What I built",
         "texts": [
-          "One area for garages, another for the Créancia team, and messaging between the two. Every status change is kept in a history, so you know who did what, and when."
+          "One area for garages, another for the Creancia team, and messaging between the two. Every status change is kept in a history, so you know who did what, and when.",
+          "The three PDFs are generated on the server, with markers that tell Yousign where to place the signature. Once the customer has signed, Yousign notifies the application through a webhook: it retrieves the signed documents, then saves the new status and its history in a single transaction.",
+          "Claim files stay private and only open through temporary links."
         ]
       }
     }
