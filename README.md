@@ -16,8 +16,9 @@ npm run dev
 | Pour changer | Fichier |
 |---|---|
 | Les textes | `messages/fr.json` et `messages/en.json` (mêmes clés dans les deux) |
-| Les repères sur l’écran d’Adhérence | `HOME_MARKS` dans `app/[locale]/page.tsx` et `public/projets/` |
+| Les repères sur l’écran d’Adhérence | `HOME_MARKS` dans `app/components/AdherenceHome.tsx` et `public/projets/` |
 | Les liens | `lib/site.ts` et `app/[locale]/page.tsx` |
+| Les études de cas | `CaseStudies` dans `messages/`, liste des pages dans `lib/case-studies.ts` |
 | Le dessin du haut de page | `app/components/ProductDrawing.tsx` |
 | L’adresse de contact | variable d’environnement `CONTACT_ADDRESS` (facultative : sans elle, le lien e-mail ne s’affiche pas) |
 | Le numéro de téléphone | `phone` dans `lib/site.ts` et `Contact.phoneNumber` dans `messages/` |

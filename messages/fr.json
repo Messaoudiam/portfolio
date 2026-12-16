@@ -24,7 +24,8 @@
       "name": "Adhérence",
       "role": "Fondateur et seul développeur",
       "period": "Depuis mai 2026",
-      "text": "Un SaaS de coaching sportif construit de zéro : programmes, nutrition, rendez-vous et abonnements."
+      "text": "Un SaaS de coaching sportif construit de zéro : programmes, nutrition, rendez-vous et abonnements.",
+      "more": "Lire l’étude de cas Adhérence"
     },
     "clicsteer": {
       "name": "ClicSteer",
@@ -221,66 +222,153 @@
       "alt": "Accueil du coach : calendrier de l’équipe, élèves à regarder en priorité et paiements à traiter."
     }
   },
-  "Creancia": {
-    "metaTitle": "Application de gestion de sinistres pour garages : Créancia",
-    "metaDescription": "Étude de cas : une application de gestion de sinistres pour garages, livrée en 8 semaines. Documents créés automatiquement, signature électronique, suivi.",
-    "title": "Une application de gestion de sinistres pour garages",
-    "intro": "Créancia suit un dossier de sinistre automobile, de sa création par le garage jusqu’au paiement de l’assurance. J’ai conçu et développé l’application seul, en 8 semaines, pour un propriétaire de garages de la région lyonnaise.",
+  "CaseStudies": {
     "back": "Voir les autres projets",
-    "before": {
-      "title": "Avant",
-      "texts": [
-        "Après un bris de glace ou un accident, le client d’un garage peut lui céder sa créance : l’assurance règle alors le garage, et non l’assuré. Cela demande plusieurs documents signés pour chaque véhicule.",
-        "Mon client les imprimait et les faisait signer sur papier, dossier par dossier. Pour être payé, il envoyait son RIB, et il fallait l’ajouter comme bénéficiaire avant de faire le virement."
-      ]
-    },
-    "challenge": {
-      "title": "Le plus dur",
-      "texts": [
-        "Le plus dur n’était pas le code, mais le métier. Je ne connaissais ni les étapes d’un dossier, ni les documents à faire signer, ni ce qu’il faut pour qu’un dossier soit complet.",
-        "Il a fallu comprendre tout cela avec mon client avant de le traduire en écrans et en règles."
-      ]
-    },
-    "steps": {
-      "title": "Le parcours d’un dossier",
-      "texts": [
-        "L’application gère deux types de sinistres : le bris de glace et la carrosserie."
-      ],
-      "list": [
-        [
-          "Le garage crée le dossier",
-          "Il saisit le véhicule, le client, l’assurance et la date du sinistre, puis ajoute les pièces : contrôle technique, assurance, constat. S’il manque une information obligatoire, le dossier ne part pas."
-        ],
-        [
-          "Les documents se créent tout seuls",
-          "L’application remplit trois PDF : l’ordre de réparation, la convention de cession de créance et la notification destinée à l’assurance."
-        ],
-        [
-          "Le client signe en ligne",
-          "Il reçoit les trois documents par e-mail, avec Yousign. Si la demande expire ou est annulée, le garage peut la renvoyer."
-        ],
-        [
-          "Le dossier se met à jour",
-          "Dès la signature, les documents signés sont rangés dans le dossier et son statut change, sans intervention."
-        ],
-        [
-          "L’équipe de Créancia prend le relais",
-          "Elle vérifie le dossier auprès de l’assurance, transmet la facture et suit le paiement. Le garage voit chaque étape et peut lui écrire depuis le dossier."
+    "adherence": {
+      "metaTitle": "Créer un SaaS de coaching sportif : étude de cas Adhérence",
+      "metaDescription": "Étude de cas : comment j’ai conçu et développé seul Adhérence, un SaaS de coaching sportif en production, utilisé par plusieurs coachs.",
+      "title": "Un SaaS de coaching sportif construit de zéro",
+      "intro": "Adhérence réunit les programmes, la nutrition, les rendez-vous et les paiements d’un coach sportif. Je l’ai conçu et développé seul, et il est en production.",
+      "before": {
+        "title": "Pourquoi",
+        "texts": [
+          "J’ai des coachs sportifs dans mon entourage, et je voulais leur faciliter la vie au travail.",
+          "Leurs outils étaient dispersés : les programmes dans Word ou Excel, les échanges sur WhatsApp, et des relances à la main pour les paiements et les séances restantes."
         ]
-      ]
+      },
+      "challenge": {
+        "title": "Le plus dur",
+        "texts": [
+          "Comprendre le métier. Le coaching sportif n’est pas ma formation, pas plus que la gestion de sinistres quand j’ai créé Créancia.",
+          "J’ai donc construit l’application avec les retours de coachs qui s’en servent, et je continue."
+        ]
+      },
+      "steps": {
+        "title": "Du programme au paiement",
+        "texts": [
+          "Le coach et l’élève ont chacun leur espace, relié à l’autre."
+        ],
+        "list": [
+          [
+            "Le coach prépare le programme",
+            "Il part d’un modèle ou d’une page blanche, fixe les objectifs de chaque exercice, puis l’assigne à un élève."
+          ],
+          [
+            "L’élève suit sa séance sur son téléphone",
+            "Il voit ses objectifs, sa charge de la dernière fois et son temps de repos. Son programme reste disponible sans réseau."
+          ],
+          [
+            "Le coach voit qui décroche",
+            "Un élève sans activité depuis 10 jours remonte tout seul. Séances, poids, nutrition et dernier bilan tiennent sur un même écran."
+          ],
+          [
+            "Les rendez-vous se prennent en ligne",
+            "Les élèves réservent sur les créneaux libres et reçoivent un rappel avant chaque rendez-vous."
+          ],
+          [
+            "Les paiements sont suivis",
+            "Le coach voit qui a payé et qui est en retard, et l’application relance les élèves à sa place."
+          ]
+        ]
+      },
+      "result": {
+        "title": "Maintenant",
+        "texts": [
+          "Adhérence est en production et utilisé par plusieurs coachs. Je continue à l’améliorer, avec 48 mises en production pour le seul mois de novembre 2026."
+        ]
+      },
+      "testimonials": {
+        "title": "Ce qu’en disent les coachs",
+        "source": "Voir les témoignages sur adherence.coach",
+        "list": [
+          {
+            "name": "Reida Rabah",
+            "role": "Coach sportif, Lyon",
+            "quote": [
+              "« Avant, je gérais tout avec Word et WhatsApp, et je devais relancer mes élèves à chaque fois pour les paiements et les séances qu’il leur restait.",
+              "Maintenant, ils savent où ils en sont et ils ont leur programme vraiment détaillé.",
+              "C’est complet, et franchement, c’est un gain de temps. »"
+            ]
+          },
+          {
+            "name": "William Marimoutou",
+            "role": "Coach sportif, Lyon",
+            "quote": [
+              "« Quand je suis avec mon élève, j’ouvre sa séance du jour, je revois ce qui a été fait à la séance précédente et j’ajuste en direct s’il a réussi les objectifs fixés.",
+              "Avant, je faisais tout seul sur des tableaux Excel.",
+              "Et la prise en main est facile, sur ordinateur comme sur téléphone. »"
+            ]
+          }
+        ]
+      },
+      "build": {
+        "title": "Ce que j’ai construit",
+        "texts": [
+          "Toute l’application : l’espace du coach, celui de l’élève, les abonnements et le site public.",
+          "Elle comprend aussi un assistant IA. Le coach lui écrit ce qu’il veut faire, l’assistant le prépare, et rien ne change sans sa validation."
+        ]
+      }
     },
-    "result": {
-      "title": "Maintenant",
-      "texts": [
-        "Il n’y a plus de documents à imprimer ni à faire signer sur papier. Les garages paient le service par carte, avec Stripe, sans échange de RIB.",
-        "Les vérifications auprès de l’assurance restent faites par une personne. Pour le reste, mon client a moins de contrôles à faire et peut traiter plus de dossiers."
-      ]
-    },
-    "build": {
-      "title": "Ce que j’ai construit",
-      "texts": [
-        "Un espace pour les garages, un autre pour l’équipe de Créancia, et une messagerie entre les deux. Chaque changement de statut est gardé dans un historique : on sait qui a fait quoi, et quand."
-      ]
+    "creancia": {
+      "metaTitle": "Application de gestion de sinistres pour garages : Créancia",
+      "metaDescription": "Étude de cas : une application de gestion de sinistres pour garages, livrée en 8 semaines. Documents créés automatiquement, signature électronique, suivi.",
+      "title": "Une application de gestion de sinistres pour garages",
+      "intro": "Créancia suit un dossier de sinistre automobile, de sa création par le garage jusqu’au paiement de l’assurance. J’ai conçu et développé l’application seul, en 8 semaines, pour un propriétaire de garages de la région lyonnaise.",
+      "before": {
+        "title": "Avant",
+        "texts": [
+          "Après un bris de glace ou un accident, le client d’un garage peut lui céder sa créance : l’assurance règle alors le garage, et non l’assuré. Cela demande plusieurs documents signés pour chaque véhicule.",
+          "Mon client les imprimait et les faisait signer sur papier, dossier par dossier. Pour être payé, il envoyait son RIB, et il fallait l’ajouter comme bénéficiaire avant de faire le virement."
+        ]
+      },
+      "challenge": {
+        "title": "Le plus dur",
+        "texts": [
+          "Le plus dur n’était pas le code, mais le métier. Je ne connaissais ni les étapes d’un dossier, ni les documents à faire signer, ni ce qu’il faut pour qu’un dossier soit complet.",
+          "Il a fallu comprendre tout cela avec mon client avant de le traduire en écrans et en règles."
+        ]
+      },
+      "steps": {
+        "title": "Le parcours d’un dossier",
+        "texts": [
+          "L’application gère deux types de sinistres : le bris de glace et la carrosserie."
+        ],
+        "list": [
+          [
+            "Le garage crée le dossier",
+            "Il saisit le véhicule, le client, l’assurance et la date du sinistre, puis ajoute les pièces : contrôle technique, assurance, constat. S’il manque une information obligatoire, le dossier ne part pas."
+          ],
+          [
+            "Les documents se créent tout seuls",
+            "L’application remplit trois PDF : l’ordre de réparation, la convention de cession de créance et la notification destinée à l’assurance."
+          ],
+          [
+            "Le client signe en ligne",
+            "Il reçoit les trois documents par e-mail, avec Yousign. Si la demande expire ou est annulée, le garage peut la renvoyer."
+          ],
+          [
+            "Le dossier se met à jour",
+            "Dès la signature, les documents signés sont rangés dans le dossier et son statut change, sans intervention."
+          ],
+          [
+            "L’équipe de Créancia prend le relais",
+            "Elle vérifie le dossier auprès de l’assurance, transmet la facture et suit le paiement. Le garage voit chaque étape et peut lui écrire depuis le dossier."
+          ]
+        ]
+      },
+      "result": {
+        "title": "Maintenant",
+        "texts": [
+          "Il n’y a plus de documents à imprimer ni à faire signer sur papier. Les garages paient le service par carte, avec Stripe, sans échange de RIB.",
+          "Les vérifications auprès de l’assurance restent faites par une personne. Pour le reste, mon client a moins de contrôles à faire et peut traiter plus de dossiers."
+        ]
+      },
+      "build": {
+        "title": "Ce que j’ai construit",
+        "texts": [
+          "Un espace pour les garages, un autre pour l’équipe de Créancia, et une messagerie entre les deux. Chaque changement de statut est gardé dans un historique : on sait qui a fait quoi, et quand."
+        ]
+      }
     }
   }
 }

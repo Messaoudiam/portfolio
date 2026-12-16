@@ -3,26 +3,22 @@ import { setRequestLocale } from "next-intl/server";
 import Image from "next/image";
 import Link from "next/link";
 import { use } from "react";
+import AdherenceHome from "@/app/components/AdherenceHome";
 import ContactFooter from "@/app/components/ContactFooter";
 import Parts from "@/app/components/Parts";
 import ProductDrawing from "@/app/components/ProductDrawing";
 import SiteHeader from "@/app/components/SiteHeader";
 import { ProfileData } from "@/app/components/StructuredData";
+import type { CaseStudyId } from "@/lib/case-studies";
 import { mono, serif } from "@/lib/fonts";
 import { SITE } from "@/lib/site";
 import s from "./home.module.css";
 
-/** Zones repérées sur la capture d'accueil (1440 × 900). */
-const HOME_MARKS = [
-  { left: "19.4%", top: "19.1%", width: "29%", height: "66.7%" },
-  { left: "50%", top: "19.1%", width: "48.4%", height: "51%" },
-];
-
 const INDEX = ["adherence", "clicsteer", "creancia"] as const;
 
 const OTHERS = [
-  { id: "clicsteer", site: "clicsteer.com", url: "https://clicsteer.com", page: null },
-  { id: "creancia", site: null, url: null, page: "/creancia" },
+  { id: "clicsteer", site: "clicsteer.com", url: "https://clicsteer.com" },
+  { id: "creancia", site: null, url: null },
 ] as const;
 
 export default function Home({ params }: { params: Promise<{ locale: string }> }) {
@@ -30,7 +26,6 @@ export default function Home({ params }: { params: Promise<{ locale: string }> }
   setRequestLocale(locale);
   const plan = useTranslations("Plan");
   const hero = useTranslations("Hero");
-  const viewer = useTranslations("Viewer");
   const projects = useTranslations("Projects");
   const background = useTranslations("Background");
   const contact = useTranslations("Contact");
@@ -40,6 +35,14 @@ export default function Home({ params }: { params: Promise<{ locale: string }> }
       <a href={url} target="_blank" rel="noopener" className={`${s.link} inline-block py-3`}>
         {projects("visit", { site })}
       </a>
+    </p>
+  );
+
+  const caseStudy = (id: CaseStudyId) => (
+    <p>
+      <Link href={`/${locale}/${id}`} className={`${s.link} inline-block py-3`}>
+        {projects(`${id}.more`)}
+      </Link>
     </p>
   );
 
@@ -125,43 +128,12 @@ export default function Home({ params }: { params: Promise<{ locale: string }> }
             <p className="max-w-[46ch] text-2xl leading-snug">{projects("adherence.text")}</p>
             <Parts rows={plan.raw("parts.adherence")} />
             {visit("adherence.coach", "https://www.adherence.coach")}
-            <figure className="mt-12">
-              <div className={s.plate}>
-                <div className={s.marks}>
-                  <Image
-                    src="/projets/adherence-accueil.png"
-                    alt={viewer("home.alt")}
-                    width={1440}
-                    height={900}
-                    quality={90}
-                    sizes="(min-width: 82rem) 860px, 95vw"
-                    className="h-auto w-full"
-                  />
-                  {HOME_MARKS.map((area, index) => (
-                    <span key={area.left} aria-hidden="true" className={s.mark} style={area}>
-                      <span className={s.number}>{index + 1}</span>
-                    </span>
-                  ))}
-                </div>
-              </div>
-              <figcaption className="mt-4 grid gap-x-8 gap-y-3 md:grid-cols-2">
-                <p>{viewer("home.text")}</p>
-                <ol className="space-y-1.5">
-                  {(plan.raw("figures.homeParts") as string[]).map((part, index) => (
-                    <li key={part} className="flex items-center gap-3">
-                      <span aria-hidden="true" className={s.number}>
-                        {index + 1}
-                      </span>
-                      {part}
-                    </li>
-                  ))}
-                </ol>
-              </figcaption>
-            </figure>
+            {caseStudy("adherence")}
+            <AdherenceHome className="mt-12" />
           </div>
         </section>
 
-        {OTHERS.map(({ id, site, url, page }) => (
+        {OTHERS.map(({ id, site, url }) => (
           <section key={id} aria-labelledby={id} className={s.row}>
             <div className={s.rail}>
               <h2 id={id} className="text-4xl leading-tight">
@@ -184,13 +156,7 @@ export default function Home({ params }: { params: Promise<{ locale: string }> }
               )}
               <Parts rows={plan.raw(`parts.${id}`)} />
               {url && visit(site, url)}
-              {page && (
-                <p className="mt-2">
-                  <Link href={`/${locale}${page}`} className={`${s.link} inline-block py-3`}>
-                    {projects(`${id}.more`)}
-                  </Link>
-                </p>
-              )}
+              {id === "creancia" && caseStudy(id)}
             </div>
           </section>
         ))}
