@@ -251,17 +251,15 @@ export default function Home({ params }: { params: Promise<{ locale: string }> }
             <h2 className="text-[clamp(2.5rem,5vw,4.25rem)] leading-tight">{contact("title")}</h2>
             <p className="mt-4 max-w-[52ch] text-lg">{contact("text")}</p>
             <div className="mt-8 flex flex-wrap items-center gap-x-7 gap-y-3">
+              <a href={`tel:${SITE.phone}`} className={s.primary}>
+                {contact("phone")}
+              </a>
               {SITE.contactAddress && (
-                <a href={`mailto:${SITE.contactAddress}`} className={s.primary}>
+                <a href={`mailto:${SITE.contactAddress}`} className={`${s.link} py-2`}>
                   {contact("email")}
                 </a>
               )}
-              <a
-                href={SITE.linkedin}
-                target="_blank"
-                rel="noopener"
-                className={SITE.contactAddress ? `${s.link} py-2` : s.primary}
-              >
+              <a href={SITE.linkedin} target="_blank" rel="noopener" className={`${s.link} py-2`}>
                 {contact("linkedin")}
               </a>
               <a href={SITE.github} target="_blank" rel="noopener" className={`${s.link} py-2`}>

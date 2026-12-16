@@ -3,6 +3,7 @@ export const SITE = {
   name: "Messaoud Zouggab",
   linkedin: "https://www.linkedin.com/in/messaoud-zouggab/",
   github: "https://github.com/Messaoudiam",
-  /** Facultatif : sans cette variable, le bouton principal de contact mène à LinkedIn. */
+  phone: "+33652076960",
+  /** Facultatif : sans cette variable, le lien e-mail ne s’affiche pas. */
   contactAddress: process.env.CONTACT_ADDRESS,
 } as const;

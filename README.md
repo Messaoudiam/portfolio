@@ -19,6 +19,7 @@ npm run dev
 | Les repères sur l’écran d’Adhérence | `HOME_MARKS` dans `app/[locale]/page.tsx` et `public/projets/` |
 | Les liens | `lib/site.ts` et `app/[locale]/page.tsx` |
 | Le dessin du haut de page | `app/components/ProductDrawing.tsx` |
-| L’adresse de contact | variable d’environnement `CONTACT_ADDRESS` (facultative : sans elle, le bouton mène à LinkedIn) |
+| L’adresse de contact | variable d’environnement `CONTACT_ADDRESS` (facultative : sans elle, le lien e-mail ne s’affiche pas) |
+| Le numéro de téléphone | `phone` dans `lib/site.ts` et `Contact.phone` dans `messages/` |
 
 Les captures d’Adhérence ne montrent que des données fictives.
