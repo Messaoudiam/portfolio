@@ -24,6 +24,7 @@ export function ProfileData({ locale }: { locale: string }) {
           image: `${SITE.url}/messaoud-zouggab.webp`,
           address: { "@type": "PostalAddress", addressLocality: "Lyon", addressCountry: "FR" },
           sameAs: [SITE.linkedin, SITE.github],
+          worksFor: { "@type": "Organization", ...SITE.company },
           knowsAbout: ["TypeScript", "React", "Next.js", "Node.js", "NestJS", "PostgreSQL", "Docker"],
         },
       }}

@@ -1,6 +1,6 @@
 {
   "Meta": {
-    "title": "Développeur fullstack freelance à Lyon | Messaoud Zouggab",
+    "title": "Messaoud Zouggab, développeur fullstack React et NestJS",
     "description": "Développeur fullstack freelance à Lyon et en full remote : React, Next.js, Node.js, NestJS. Je construis des produits web, du besoin à la mise en ligne.",
     "jobTitle": "Développeur fullstack TypeScript"
   },
@@ -12,7 +12,7 @@
     "otherLanguage": "English"
   },
   "Hero": {
-    "job": "Développeur fullstack freelance à Lyon",
+    "job": "Développeur fullstack freelance",
     "intro": "Je travaille en TypeScript, avec React, Next.js, Node.js et NestJS. En full remote ou à Lyon.",
     "contact": "Me contacter",
     "projects": "Voir les projets"
@@ -34,10 +34,10 @@
       "text": "Un logiciel de conformité utilisé par plus de 200 établissements et 1 000 personnes. J’ai choisi les technologies de la nouvelle version, développée à deux."
     },
     "creancia": {
-      "name": "Créancia",
+      "name": "Creancia",
       "role": "Mission freelance, seul développeur",
-      "period": "Octobre à décembre 2025",
-      "text": "Une application de suivi des dossiers de sinistre, pour un propriétaire de garages de la région lyonnaise. Livrée en 8 semaines.",
+      "period": "Octobre 2025 à mai 2026",
+      "text": "Une application de suivi des dossiers de sinistre, pour un propriétaire de garages de la région lyonnaise qui voulait lancer son SaaS. Première version livrée en 8 semaines.",
       "story": [
         [
           "Avant",
@@ -52,11 +52,14 @@
           "S’il manque une information obligatoire, le dossier ne part pas. Sinon, les trois documents à signer sont créés et envoyés par Yousign, et le dossier se met à jour dès la signature. Les garages paient par carte, avec Stripe. Mon client a moins de vérifications à faire et peut traiter plus de dossiers."
         ]
       ],
-      "more": "Lire l’étude de cas Créancia"
+      "more": "Lire l’étude de cas Creancia"
     }
   },
   "Background": {
     "title": "Parcours",
+    "company": "Société",
+    "companyName": "Forge Agency, fondateur",
+    "companyText": "Des applications métier et des SaaS sur mesure, pour les PME et les entrepreneurs.",
     "training": "Formation",
     "devops": "DevOps, Cocadmin, 2026",
     "devopsText": "Ansible, Terraform, Kubernetes et GitLab CI.",
@@ -224,9 +227,10 @@
   },
   "CaseStudies": {
     "back": "Voir les autres projets",
+    "forge": "Lire la version côté métier sur forge-agency.fr",
     "adherence": {
-      "metaTitle": "Créer un SaaS de coaching sportif : étude de cas Adhérence",
-      "metaDescription": "Étude de cas : comment j’ai conçu et développé seul Adhérence, un SaaS de coaching sportif en production, utilisé par plusieurs coachs.",
+      "metaTitle": "Adhérence : SaaS Next.js et assistant IA, étude de cas",
+      "metaDescription": "Étude de cas technique : un SaaS de coaching sportif avec Next.js, Drizzle et Stripe, un carnet de séance hors ligne et un assistant IA de plus de 50 outils.",
       "title": "Un SaaS de coaching sportif construit de zéro",
       "intro": "Adhérence réunit les programmes, la nutrition, les rendez-vous et les paiements d’un coach sportif. Je l’ai conçu et développé seul, et il est en production.",
       "before": {
@@ -239,7 +243,7 @@
       "challenge": {
         "title": "Le plus dur",
         "texts": [
-          "Comprendre le métier. Le coaching sportif n’est pas ma formation, pas plus que la gestion de sinistres quand j’ai créé Créancia.",
+          "Comprendre le métier. Le coaching sportif n’est pas ma formation, pas plus que la gestion de sinistres quand j’ai créé Creancia.",
           "J’ai donc construit l’application avec les retours de coachs qui s’en servent, et je continue."
         ]
       },
@@ -305,15 +309,16 @@
         "title": "Ce que j’ai construit",
         "texts": [
           "Toute l’application : l’espace du coach, celui de l’élève, les abonnements et le site public.",
-          "Elle comprend aussi un assistant IA. Le coach lui écrit ce qu’il veut faire, l’assistant le prépare, et rien ne change sans sa validation."
+          "L’élève peut noter sa séance sans réseau. Ses saisies restent sur son téléphone, puis partent au serveur quand la connexion revient. Si le même exercice a été modifié ailleurs entre-temps, l’application le détecte au lieu d’écraser la saisie.",
+          "Le coach peut aussi écrire à un assistant IA ce qu’il veut faire : l’assistant le prépare, et rien ne change sans validation. Pour limiter son coût, il ne charge que les outils dont il a besoin. Mesuré sur 111 demandes types : 22 % de coût en moins par échange et autant de bonnes réponses, contre 1,4 seconde d’attente en plus."
         ]
       }
     },
     "creancia": {
-      "metaTitle": "Application de gestion de sinistres pour garages : Créancia",
-      "metaDescription": "Étude de cas : une application de gestion de sinistres pour garages, livrée en 8 semaines. Documents créés automatiquement, signature électronique, suivi.",
+      "metaTitle": "Creancia : Next.js, Yousign et Stripe, étude de cas technique",
+      "metaDescription": "Étude de cas technique : une application de gestion de sinistres pour garages, avec Next.js, Prisma, Yousign et Stripe. Première version en 8 semaines.",
       "title": "Une application de gestion de sinistres pour garages",
-      "intro": "Créancia suit un dossier de sinistre automobile, de sa création par le garage jusqu’au paiement de l’assurance. J’ai conçu et développé l’application seul, en 8 semaines, pour un propriétaire de garages de la région lyonnaise.",
+      "intro": "Creancia suit un dossier de sinistre automobile, de sa création par le garage jusqu’au paiement de l’assurance. L’idée vient d’un propriétaire de garages de la région lyonnaise, qui voulait en faire un SaaS. J’ai conçu et développé l’application seul : une première version en 8 semaines, puis des évolutions jusqu’en mai 2026.",
       "before": {
         "title": "Avant",
         "texts": [
@@ -351,7 +356,7 @@
             "Dès la signature, les documents signés sont rangés dans le dossier et son statut change, sans intervention."
           ],
           [
-            "L’équipe de Créancia prend le relais",
+            "L’équipe de Creancia prend le relais",
             "Elle vérifie le dossier auprès de l’assurance, transmet la facture et suit le paiement. Le garage voit chaque étape et peut lui écrire depuis le dossier."
           ]
         ]
@@ -366,7 +371,9 @@
       "build": {
         "title": "Ce que j’ai construit",
         "texts": [
-          "Un espace pour les garages, un autre pour l’équipe de Créancia, et une messagerie entre les deux. Chaque changement de statut est gardé dans un historique : on sait qui a fait quoi, et quand."
+          "Un espace pour les garages, un autre pour l’équipe de Creancia, et une messagerie entre les deux. Chaque changement de statut est gardé dans un historique : on sait qui a fait quoi, et quand.",
+          "Les trois PDF sont générés sur le serveur, avec des repères qui indiquent à Yousign où placer la signature. Quand le client a signé, Yousign prévient l’application par webhook : elle récupère les documents signés, puis enregistre le nouveau statut et son historique dans une même transaction.",
+          "Les pièces d’un dossier restent privées et ne s’ouvrent que par des liens temporaires."
         ]
       }
     }
