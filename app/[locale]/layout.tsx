@@ -1,14 +1,12 @@
 import type { Metadata } from "next";
 import { hasLocale } from "next-intl";
 import { getTranslations, setRequestLocale } from "next-intl/server";
-import { Instrument_Sans } from "next/font/google";
 import { notFound } from "next/navigation";
 import { routing } from "@/i18n/routing";
+import { sans } from "@/lib/fonts";
 import { SITE } from "@/lib/site";
 import StructuredData from "../components/StructuredData";
 import "../globals.css";
-
-const instrument = Instrument_Sans({ variable: "--font-instrument", subsets: ["latin"] });
 
 type Props = {
   children: React.ReactNode;
@@ -58,7 +56,7 @@ export default async function LocaleLayout({ children, params }: Props) {
   setRequestLocale(locale);
 
   return (
-    <html lang={locale} className={instrument.variable}>
+    <html lang={locale} className={sans.variable}>
       <body>
         <StructuredData locale={locale} />
         {children}

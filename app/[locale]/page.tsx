@@ -1,15 +1,12 @@
 import { useTranslations } from "next-intl";
 import { setRequestLocale } from "next-intl/server";
-import { IBM_Plex_Mono, Source_Serif_4 } from "next/font/google";
 import Image from "next/image";
 import Link from "next/link";
 import { use } from "react";
 import ProductDrawing from "@/app/components/ProductDrawing";
+import { mono, serif } from "@/lib/fonts";
 import { SITE } from "@/lib/site";
 import s from "./home.module.css";
-
-const serif = Source_Serif_4({ variable: "--font-plan-serif", subsets: ["latin"] });
-const mono = IBM_Plex_Mono({ variable: "--font-plan-mono", subsets: ["latin"], weight: "400" });
 
 /** Zones repérées sur la capture d'accueil (1440 × 900). */
 const HOME_MARKS = [
@@ -48,8 +45,8 @@ export default function Home({ params }: { params: Promise<{ locale: string }> }
   );
 
   const visit = (site: string, url: string) => (
-    <p className="mt-5">
-      <a href={url} target="_blank" rel="noopener" className={s.link}>
+    <p className="mt-2">
+      <a href={url} target="_blank" rel="noopener" className={`${s.link} inline-block py-3`}>
         {projects("visit", { site })}
       </a>
     </p>
@@ -59,11 +56,11 @@ export default function Home({ params }: { params: Promise<{ locale: string }> }
     <div className={`${serif.variable} ${mono.variable} ${s.sheet}`}>
       <header className={`${s.frame} flex flex-wrap items-center justify-between gap-x-8 py-4`}>
         <p className="font-semibold">{SITE.name}</p>
-        <nav aria-label={nav("label")} className="-mx-2 flex items-center text-base">
-          <a href="#projets" className="hidden p-2 underline-offset-4 hover:underline sm:block">
+        <nav aria-label={nav("label")} className="-mx-2 flex flex-wrap items-center text-base">
+          <a href="#projets" className="p-2 underline-offset-4 hover:underline">
             {nav("projects")}
           </a>
-          <a href="#parcours" className="hidden p-2 underline-offset-4 hover:underline sm:block">
+          <a href="#parcours" className="p-2 underline-offset-4 hover:underline">
             {nav("background")}
           </a>
           <a href="#contact" className="p-2 underline-offset-4 hover:underline">
@@ -253,7 +250,7 @@ export default function Home({ params }: { params: Promise<{ locale: string }> }
                 href={SITE.linkedin}
                 target="_blank"
                 rel="noopener"
-                className={SITE.contactAddress ? s.link : s.primary}
+                className={SITE.contactAddress ? `${s.link} py-2` : s.primary}
               >
                 {contact("linkedin")}
               </a>
