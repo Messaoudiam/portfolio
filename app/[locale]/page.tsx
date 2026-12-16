@@ -45,7 +45,7 @@ export default function Home({ params }: { params: Promise<{ locale: string }> }
           },
         ]
       : []),
-    { label: "LinkedIn", value: "messaoud-zouggab", action: contact("open"), href: SITE.linkedin },
+    { label: "LinkedIn", value: "Messaoud ZOUGGAB", action: contact("open"), href: SITE.linkedin },
     { label: "GitHub", value: "Messaoudiam", action: contact("open"), href: SITE.github },
   ];
 
